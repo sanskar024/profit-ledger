@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profit Ledger</title>
+<style>
+:root{color-scheme:light;--paper:#f8f7f3;--ink:#202820;--muted:#536056;--line:#dedfd4;--green:#214e3a;--lime:#d9e8a8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px system-ui,sans-serif}
+header{border-bottom:1px solid var(--line)}.top{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 28px}.brand{display:flex;align-items:center;gap:10px;font-weight:700}.mark{display:grid;place-items:center;background:var(--green);color:var(--lime);width:33px;height:33px;border-radius:9px}a{color:var(--green);text-underline-offset:4px}.top a{font-size:.86rem}
+main{max-width:1120px;margin:auto;padding:44px 28px 70px}h1,h2,p{margin:0}h1{font:normal clamp(2.5rem,5vw,4rem) Georgia,serif;letter-spacing:-.055em}.intro{margin:8px 0 28px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}.card{border:1px solid var(--line);background:#fffefa;border-radius:17px;padding:24px}h2{font-size:1rem;font-weight:650}textarea{display:block;width:100%;margin:13px 0;min-height:85px;resize:vertical;padding:12px;border:1px solid #afb8a7;border-radius:9px;background:white;color:var(--ink);font:inherit}button{font:inherit;cursor:pointer}.run{border:0;border-radius:8px;padding:10px 15px;background:var(--green);color:white;font-weight:650}.examples{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}.examples button{background:transparent;border:1px solid var(--line);border-radius:20px;padding:5px 10px;color:var(--green);font-size:.82rem}.result{background:var(--green);color:#faffef;border-color:var(--green)}.value{font:normal clamp(2.8rem,6vw,4.3rem) Georgia,serif;letter-spacing:-.045em;margin:12px 0 4px;color:var(--lime)}.sub{color:#dcebdd;font-size:.9rem}.stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px;border-top:1px solid #ffffff40;margin-top:17px;padding-top:13px}.stats strong{display:block;font-size:1.18rem;margin-top:3px}.stats small{color:#dcebdd}.error{color:#8b3021;margin-top:9px}.sources{margin-top:18px}.source-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.source-head span{font-size:.85rem;color:var(--muted)}.scroll{max-height:315px;overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:.9rem}th,td{padding:9px 10px;border-bottom:1px solid var(--line)}th{background:#f1f2e8;font-size:.78rem;position:sticky;top:0}td:nth-child(2){font-variant-numeric:tabular-nums}.foot{margin-top:15px;font-size:.8rem;color:var(--muted)}
+.upload{margin-bottom:18px}.upload-controls{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-top:12px}.upload-controls label{display:grid;gap:5px;font-size:.85rem}.upload-controls input{font:inherit;max-width:100%}.upload-controls button:disabled{opacity:.55;cursor:wait}.quiet{padding:8px;border:0;background:none;color:var(--green);text-decoration:underline}.upload-note{margin-top:8px;color:var(--muted);font-size:.85rem}.source-head span{text-align:right;overflow-wrap:anywhere}td:last-child{overflow-wrap:anywhere}
+ .token-counter{
+  --token-input:#d9ecae;
+  --token-output:#92d8cf;
+  min-width:0;
+  padding:13px 14px;
+  border:1px solid #ffffff38;
+  border-radius:12px;
+  background:linear-gradient(135deg,#ffffff18,#ffffff08);
+}
+.token-counter h3{margin:0;color:#e5efe2;font-size:.75rem;font-weight:650;letter-spacing:.05em}
+.token-counter strong{margin:3px 0 9px;color:#faffef;font-size:clamp(1.7rem,4vw,2.25rem);line-height:1.15;font-variant-numeric:tabular-nums}
+.token-meter{display:flex;height:5px;gap:2px;overflow:hidden;border-radius:10px;background:#ffffff25}
+.token-meter span{min-width:0}
+.token-meter .input{background:var(--token-input)}
+.token-meter .output{background:var(--token-output)}
+.token-counter dl{display:flex;flex-wrap:wrap;column-gap:14px;row-gap:3px;margin:9px 0 0;font-size:.74rem;color:#e5efe2}
+.token-counter dl div{display:flex;align-items:center;gap:5px}
+.token-counter dt::before{display:inline-block;width:6px;height:6px;margin-right:5px;border-radius:50%;background:var(--token-input);content:''}
+.token-counter dl div + div dt::before{background:var(--token-output)}
+.token-counter dd{margin:0;color:#fff;font-weight:650;font-variant-numeric:tabular-nums}
+.token-counter p{margin-top:7px;color:#dcebdd;font-size:.75rem}
+.token-counter p:empty{display:none}
+@media(max-width:380px){.stats{grid-template-columns:1fr}}
+@media(max-width:695px){.grid{grid-template-columns:1fr}main{padding:30px 16px}.top{padding:14px 16px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand"><span class="mark" aria-hidden="true">₹</span>Profit Ledger</div><a id="drive" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/1nFQXMVCVYufzgIhNJFDQaZNLk3coGxqg">Google Drive folder ↗</a></div></header>
+<main>
+<h1>Daily profit explorer</h1>
+<p class="intro">Upload your profit data, then ask for the total over any date range.</p>
+<section class="card upload">
+<h2>Profit data</h2>
+<form id="upload-form">
+<div class="upload-controls">
+<label>Upload a file<input id="upload-file" type="file" accept=".xlsx,.xls,.csv,.txt" required></label>
+<button id="upload-button" class="run" type="submit">Upload and index</button>
+<button id="use-sample" class="quiet" type="button" hidden>Use Drive sample</button>
+</div>
+<p class="upload-note">Excel, CSV or TXT, up to 5 MB. Use <strong>Date</strong> and <strong>Profit</strong> columns. <a href="/sample.xlsx" download>Download sample Excel</a></p>
+<p id="upload-message" class="upload-note" role="status"></p>
+<p id="upload-error" class="error" role="alert" hidden></p>
+</form>
+</section>
+<div class="grid">
+<section class="card">
+<form id="form">
+<h2><label for="query">Your question</label></h2>
+<textarea id="query" maxlength="300" required>Give me the total profit for the first week of the year.</textarea>
+<button class="run" type="submit">Calculate profit →</button>
+<p id="error" class="error" role="alert" hidden></p>
+</form>
+<div id="examples" class="examples" aria-label="Example questions">
+<button data-query="Give me the total profit for the first week of the year.">First week</button>
+<button data-query="What was the profit from 10 Feb to 3 Mar?">10 Feb – 3 Mar</button>
+<button data-query="How much did we make in Q4?">Q4</button>
+<button data-query="What was the total for the full year?">Full year</button>
+</div>
+</section>
+<section class="card result" aria-live="polite">
+<h2>Total profit</h2>
+<p class="value" id="total">—</p>
+<p class="sub" id="range">Run a query to see its date range</p>
+<div class="stats">
+  <div><small>Source records matched</small><strong id="files">—</strong></div>
+  <section class="token-counter" aria-labelledby="token-title">
+    <h3 id="token-title">Total tokens used</h3>
+    <strong id="tokens">—</strong>
+    <div class="token-meter" aria-hidden="true">
+      <span class="input" id="token-input-bar"></span>
+      <span class="output" id="token-output-bar"></span>
+    </div>
+    <dl>
+      <div><dt>Input</dt><dd id="token-input">—</dd></div>
+      <div><dt>Output</dt><dd id="token-output">—</dd></div>
+    </dl>
+    <p id="token-breakdown"></p>
+  </section>
+</div>
+</section>
+</div>
+<section class="card sources">
+<div class="source-head"><h2>Retrieved sources</h2><span id="status"></span></div>
+<div class="scroll" tabindex="0" aria-label="Daily source records">
+<table><thead><tr><th scope="col">Date</th><th scope="col">Profit</th><th scope="col">Source</th></tr></thead><tbody id="sources"></tbody></table>
+</div>
+<p class="foot">Date ranges include both endpoints. For files spanning multiple years, include the year in your question.</p>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const dateFormat = new Intl.DateTimeFormat('en-GB', {day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const money = new Intl.NumberFormat('en-IN', {maximumFractionDigits:2});
+const day = value => dateFormat.format(new Date(value));
+let requestNumber = 0;
+let activeUpload = null;
+try { activeUpload = JSON.parse(sessionStorage.getItem('profit-ledger-upload')); } catch {}
+function showDataset() {
+  $('use-sample').hidden = !activeUpload;
+  $('examples').hidden = !!activeUpload;
+  $('examples').style.display = activeUpload ? 'none' : '';
+  if (activeUpload) {
+    $('status').textContent = activeUpload.name;
+    const yearNote = activeUpload.inferred_year ? ' · Used ' + activeUpload.inferred_year + ' for dates without a year' : '';
+    $('upload-message').textContent = activeUpload.records + ' records indexed · ' + day(activeUpload.start) + ' – ' + day(activeUpload.end) + yearNote;
+  } else {
+    $('status').textContent = 'Google Drive sample';
+    $('upload-message').textContent = 'Using the Google Drive sample.';
+  }
+}
+function resetResult(message = 'Run a query to see its date range') {
+  ++requestNumber;
+  $('error').hidden = true;
+  $('range').textContent = message;
+  $('total').textContent = '—';
+  $('files').textContent = '—';
+  showTokenUsage();
+  $('sources').replaceChildren();
+}
+function showTokenUsage(tokens, note = '') {
+  $('tokens').textContent = tokens ? money.format(tokens.total) : '—';
+  for (const part of ['input', 'output']) {
+    $('token-' + part).textContent = tokens ? money.format(tokens[part]) : '—';
+    $('token-' + part + '-bar').style.flexGrow = tokens?.[part] ?? 0;
+  }
+  $('token-breakdown').textContent = note;
+}
+async function calculate() {
+  resetResult('Interpreting your question…');
+  const current = requestNumber;
+  try {
+    const response = await fetch('/api/query', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({query:$('query').value.trim(),dataset_id:activeUpload?.dataset_id ?? null,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone,utc_offset_minutes:-new Date().getTimezoneOffset()})});
+    const data = await response.json();
+    if (current !== requestNumber) return;
+    const note = data.cached ? 'Cached date range' : !data.tokens ? 'Usage unavailable' : '';
+    showTokenUsage(data.tokens, note);
+    if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Enter a date range.');
+    $('total').textContent = data.sources.length ? 'Rs. ' + money.format(data.total) : 'No records';
+    $('range').textContent = data.start === data.end ? day(data.start) : day(data.start) + ' – ' + day(data.end);
+    if (!data.sources.length && activeUpload) {
+      $('range').textContent += '. File covers ' + day(activeUpload.start) + ' – ' + day(activeUpload.end) + '.';
+    }
+    $('files').textContent = data.sources.length;
+    const rows = data.sources.map(source => {
+      const row = document.createElement('tr');
+      row.insertCell().textContent = day(source.date);
+      row.insertCell().textContent = 'Rs. ' + money.format(source.profit);
+      const cell = row.insertCell();
+      if (source.url) {
+        const link = document.createElement('a');
+        link.textContent = source.name;
+        link.href = source.url;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        cell.append(link);
+      } else {
+        cell.textContent = source.name;
+      }
+      return row;
+    });
+    $('sources').replaceChildren(...rows);
+  } catch (error) {
+    if (current !== requestNumber) return;
+    if ($('tokens').textContent === '—') showTokenUsage(undefined, 'Usage unavailable');
+    $('range').textContent = 'No result';
+    $('error').textContent = error.message;
+    $('error').hidden = false;
+  }
+}
+$('form').addEventListener('submit', event => {event.preventDefault(); calculate();});
+document.querySelectorAll('[data-query]').forEach(button => button.addEventListener('click', () => {
+  $('query').value = button.dataset.query;
+  calculate();
+}));
+$('upload-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const file = $('upload-file').files[0];
+  if (!file) return;
+  const button = $('upload-button');
+  button.disabled = true;
+  $('upload-error').hidden = true;
+  $('upload-message').textContent = 'Indexing ' + file.name + '…';
+  try {
+    const params = new URLSearchParams({filename:file.name});
+    const result = await fetch('/api/upload?' + params, {method:'POST',body:file});
+    const data = await result.json();
+    if (!result.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Check the file format.');
+    activeUpload = data;
+    sessionStorage.setItem('profit-ledger-upload', JSON.stringify(data));
+    showDataset();
+    $('query').value = 'Total profit for all dates';
+    resetResult();
+  } catch (error) {
+    showDataset();
+    $('upload-error').textContent = error.message;
+    $('upload-error').hidden = false;
+  } finally {
+    button.disabled = false;
+  }
+});
+$('use-sample').addEventListener('click', () => {
+  activeUpload = null;
+  sessionStorage.removeItem('profit-ledger-upload');
+  $('upload-error').hidden = true;
+  showDataset();
+  $('query').value = 'Give me the total profit for the first week of the year.';
+  resetResult();
+});
+showDataset();
+if (activeUpload) $('query').value = 'Total profit for all dates';
+</script>
+</body>
+</html>
