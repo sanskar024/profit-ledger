@@ -13,7 +13,7 @@ from uploads import MAX_BYTES, MAX_ROWS, Ledger, read_upload
 
 FOLDER = "application/vnd.google-apps.folder"
 SHEET = "application/vnd.google-apps.spreadsheet"
-SUFFIXES = {".xlsx", ".xls", ".csv", ".txt"}
+SUFFIXES = {".xlsx", ".xls", ".csv", ".txt",".docx"}
 DRIVE_ID = re.compile(r"[A-Za-z0-9_-]{10,150}")
 MAX_FILES = 500
 
