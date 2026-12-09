@@ -102,6 +102,7 @@ class ProfitQueries(LedgerTestCase):
         self.assertEqual(result["sources"][0]["profit"], 101)
         self.assertEqual(result["tokens"]["total"], 0)
         self.assertTrue(result["cached"])
+        self.assertEqual(result["original_tokens"], {"input": 310, "output": 55, "total": 365})
         self.provider.assert_called_once()
 
     def test_bare_dates_prompt_for_a_range_without_model_usage(self):

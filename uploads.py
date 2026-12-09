@@ -2,7 +2,7 @@ import csv
 import re
 from bisect import bisect_left, bisect_right
 from collections import OrderedDict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime
 from decimal import Decimal, InvalidOperation
 from io import BytesIO, StringIO
@@ -31,6 +31,7 @@ class Ledger:
     dates: tuple
     rows: tuple
     inferred_year: int | None
+    source_links: dict[str, str] = field(default_factory=dict)
 
     def retrieve(self, start, end):
         return self.rows[bisect_left(self.dates, start):bisect_right(self.dates, end)]

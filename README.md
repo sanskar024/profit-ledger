@@ -1,6 +1,6 @@
 # Profit Ledger
 
-Upload a profit ledger, ask a date-range question, and inspect the source records and tokens used. The app uses Python, FastAPI, JavaScript, and a SQLite index for the original Google Drive sample. Groq runs the language model that interprets questions.
+Upload a profit ledger, ask a date-range question, and inspect the source records and tokens used. The app uses Python, FastAPI, JavaScript, and a SQLite index for the Google Drive Excel sample. Groq runs the language model that interprets questions.
 
 ## Run locally
 
@@ -43,11 +43,17 @@ The server also accepts a key file via `GROQ_API_KEY_FILE`. Supply credentials a
 
 Each upload is held in server memory and addressed by a random identifier stored in the tab session. Uploads expire after eight hours, when the server restarts, or when the server evicts older uploads at capacity.
 
-## Original Google Drive sample
+## Connect a Google Drive file or folder
 
-The original 365 records remain available via **Use Drive sample**. “Give me the total profit for the first week of the year” returns **Rs. 28** from seven documents. “What was the total for the full year?” returns **Rs. 66,795**. The Excel sample contains the same records and can be used to demonstrate the complete upload flow.
+Open **Connect a Google Drive file or folder**, paste the link, and click **Connect and index**. Connecting your own Drive sources requires a Google OAuth access token with the `https://www.googleapis.com/auth/drive.readonly` scope and access to the linked item. Enter the token in the form, or set `GOOGLE_DRIVE_ACCESS_TOKEN` for the server before starting it. The token is used to import the source.
 
-The included snapshot contains source text and links. To refresh it, set `GOOGLE_DRIVE_ACCESS_TOKEN` to an OAuth access token with read access to the folder and run `python index.py`. The application reloads the Drive sample when its snapshot changes.
+The app supports Google Sheets, Excel, CSV, and TXT, including supported files directly inside a folder. Each file can be up to 5 MB, and a connected source can have up to 500 supported files and 20,000 rows. Results link to the original Drive files. Connect the source again to read any changes.
+
+## Google Drive Excel sample
+
+The 365 daily records from Google Drive remain available via **Use Drive sample**. “Give me the total profit for the first week of the year” returns **Rs. 28** from seven Excel workbooks. “What was the total for the full year?” returns **Rs. 66,795**. The Excel sample contains the same records and can be used to demonstrate the complete upload flow.
+
+The included synthetic snapshot supports queries out of the box. To index and cite your own Drive workbooks, set `GOOGLE_DRIVE_FOLDER_ID` and `GOOGLE_DRIVE_ACCESS_TOKEN`, then run `python index.py` with an OAuth token that can read the folder. The application reloads the Drive sample when its snapshot changes.
 
 ## API and tests
 

@@ -35,10 +35,14 @@ main{max-width:1120px;margin:auto;padding:44px 28px 70px}h1,h2,p{margin:0}h1{fon
 .token-counter p:empty{display:none}
 @media(max-width:380px){.stats{grid-template-columns:1fr}}
 @media(max-width:695px){.grid{grid-template-columns:1fr}main{padding:30px 16px}.top{padding:14px 16px}.card{padding:16px}}
+.drive-connect{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+.drive-connect summary{color:var(--green);font-size:.9rem;font-weight:650;cursor:pointer}
+.drive-connect label{min-width:0;flex:1 1 240px}
+.drive-connect input{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;padding:9px 11px}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand"><span class="mark" aria-hidden="true">₹</span>Profit Ledger</div><a id="drive" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/1nFQXMVCVYufzgIhNJFDQaZNLk3coGxqg">Google Drive folder ↗</a></div></header>
+<header><div class="top"><div class="brand"><span class="mark" aria-hidden="true">₹</span>Profit Ledger</div><a id="drive" target="_blank" rel="noopener" hidden>Google Drive folder ↗</a></div></header>
 <main>
 <h1>Daily profit explorer</h1>
 <p class="intro">Upload your profit data, then ask for the total over any date range.</p>
@@ -51,9 +55,20 @@ main{max-width:1120px;margin:auto;padding:44px 28px 70px}h1,h2,p{margin:0}h1{fon
 <button id="use-sample" class="quiet" type="button" hidden>Use Drive sample</button>
 </div>
 <p class="upload-note">Excel, CSV or TXT, up to 5 MB. Use <strong>Date</strong> and <strong>Profit</strong> columns. <a href="/sample.xlsx" download>Download sample Excel</a></p>
+</form>
+<details class="drive-connect">
+<summary>Connect a Google Drive file or folder</summary>
+<form id="drive-form">
+<div class="upload-controls">
+<label>Google Drive link<input id="drive-link" type="url" placeholder="https://drive.google.com/…" maxlength="1000" required></label>
+<label>Drive access token<input id="drive-token" type="password" autocomplete="off" placeholder="If needed"></label>
+<button id="drive-button" class="run" type="submit">Connect and index</button>
+</div>
+<p class="upload-note">Supports Google Sheets, Excel, CSV and TXT. For a folder, the app reads supported files directly inside it. Custom sources need a read-only Drive access token unless the server already has one.</p>
+</form>
+</details>
 <p id="upload-message" class="upload-note" role="status"></p>
 <p id="upload-error" class="error" role="alert" hidden></p>
-</form>
 </section>
 <div class="grid">
 <section class="card">
@@ -130,7 +145,8 @@ function resetResult(message = 'Run a query to see its date range') {
   showTokenUsage();
   $('sources').replaceChildren();
 }
-function showTokenUsage(tokens, note = '') {
+function showTokenUsage(tokens, note = '', title = 'Total tokens used') {
+  $('token-title').textContent = title;
   $('tokens').textContent = tokens ? money.format(tokens.total) : '—';
   for (const part of ['input', 'output']) {
     $('token-' + part).textContent = tokens ? money.format(tokens[part]) : '—';
@@ -145,8 +161,12 @@ async function calculate() {
     const response = await fetch('/api/query', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({query:$('query').value.trim(),dataset_id:activeUpload?.dataset_id ?? null,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone,utc_offset_minutes:-new Date().getTimezoneOffset()})});
     const data = await response.json();
     if (current !== requestNumber) return;
-    const note = data.cached ? 'Cached date range' : !data.tokens ? 'Usage unavailable' : '';
-    showTokenUsage(data.tokens, note);
+    if (data.cached && data.original_tokens) {
+      showTokenUsage(data.original_tokens, 'Cache hit · 0 new tokens this query', 'Original model tokens');
+    } else {
+      const note = !data.tokens ? 'Usage unavailable' : data.tokens.total === 0 ? 'Model call skipped' : '';
+      showTokenUsage(data.tokens, note);
+    }
     if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Enter a date range.');
     $('total').textContent = data.sources.length ? 'Rs. ' + money.format(data.total) : 'No records';
     $('range').textContent = data.start === data.end ? day(data.start) : day(data.start) + ' – ' + day(data.end);
@@ -185,19 +205,16 @@ document.querySelectorAll('[data-query]').forEach(button => button.addEventListe
   $('query').value = button.dataset.query;
   calculate();
 }));
-$('upload-form').addEventListener('submit', async event => {
-  event.preventDefault();
-  const file = $('upload-file').files[0];
-  if (!file) return;
-  const button = $('upload-button');
-  button.disabled = true;
+async function indexSource(url, options, message) {
+  $('upload-button').disabled = true;
+  $('drive-button').disabled = true;
+  $('use-sample').disabled = true;
   $('upload-error').hidden = true;
-  $('upload-message').textContent = 'Indexing ' + file.name + '…';
+  $('upload-message').textContent = message;
   try {
-    const params = new URLSearchParams({filename:file.name});
-    const result = await fetch('/api/upload?' + params, {method:'POST',body:file});
+    const result = await fetch(url, options);
     const data = await result.json();
-    if (!result.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Check the file format.');
+    if (!result.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Check the data source.');
     activeUpload = data;
     sessionStorage.setItem('profit-ledger-upload', JSON.stringify(data));
     showDataset();
@@ -208,8 +225,25 @@ $('upload-form').addEventListener('submit', async event => {
     $('upload-error').textContent = error.message;
     $('upload-error').hidden = false;
   } finally {
-    button.disabled = false;
+    $('upload-button').disabled = false;
+    $('drive-button').disabled = false;
+    $('use-sample').disabled = false;
   }
+}
+$('upload-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const file = $('upload-file').files[0];
+  if (!file) return;
+  const params = new URLSearchParams({filename:file.name});
+  indexSource('/api/upload?' + params, {method:'POST', body:file}, 'Indexing ' + file.name + '…');
+});
+$('drive-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const body = JSON.stringify({link:$('drive-link').value, access_token:$('drive-token').value || null});
+  $('drive-token').value = '';
+  indexSource('/api/drive/connect', {
+    method:'POST', headers:{'Content-Type':'application/json'}, body,
+  }, 'Indexing Google Drive source…');
 });
 $('use-sample').addEventListener('click', () => {
   activeUpload = null;
@@ -219,6 +253,12 @@ $('use-sample').addEventListener('click', () => {
   $('query').value = 'Give me the total profit for the first week of the year.';
   resetResult();
 });
+fetch('/api/index').then(response => response.json()).then(data => {
+  if (data.folder) {
+    $('drive').href = data.folder;
+    $('drive').hidden = false;
+  }
+}).catch(() => {});
 showDataset();
 if (activeUpload) $('query').value = 'Total profit for all dates';
 </script>

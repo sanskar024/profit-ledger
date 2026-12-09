@@ -36,6 +36,7 @@ class Interpretation:
     tokens: dict
     model: str
     cached: bool = False
+    original_tokens: dict | None = None
 
 
 class InterpretationCache:
@@ -78,7 +79,8 @@ class InterpretationCache:
 
     @staticmethod
     def _reuse(result):
-        return replace(result, tokens={"input": 0, "output": 0, "total": 0}, cached=True)
+        return replace(result, tokens={"input": 0, "output": 0, "total": 0},
+                       cached=True, original_tokens=result.tokens)
 
 
 def resolve_question(question, first, last, *, today):

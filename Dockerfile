@@ -2,7 +2,7 @@ FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
-COPY --chmod=644 app.py index.py query.py llm.py uploads.py index.html drive_snapshot.json sample-profits.xlsx ./
+COPY --chmod=644 app.py drive_connect.py index.py query.py llm.py uploads.py index.html drive_snapshot.json sample-profits.xlsx ./
 RUN useradd --system appuser
 USER appuser
 EXPOSE 3000

@@ -1,2561 +1,2926 @@
 {
-  "folder_id": "1nFQXMVCVYufzgIhNJFDQaZNLk3coGxqg",
-  "indexed_at": "2026-12-08T16:13:52.784Z",
+  "folder_id": null,
+  "indexed_at": "2026-12-09T06:59:17.654941+00:00",
   "files": [
     {
-      "id": "1wTj69P4P5HkNkJOGiYobRay3yL50OIl2",
-      "name": "001-01-01.txt",
-      "url": "https://drive.google.com/file/d/1wTj69P4P5HkNkJOGiYobRay3yL50OIl2/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Jan, Profit: Rs. 1\n"
+      "id": "sample-001",
+      "name": "001-01-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-01",
+      "profit_paise": 100
+    },
+    {
+      "id": "sample-002",
+      "name": "002-01-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-02",
+      "profit_paise": 200
+    },
+    {
+      "id": "sample-003",
+      "name": "003-01-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-03",
+      "profit_paise": 300
+    },
+    {
+      "id": "sample-004",
+      "name": "004-01-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-04",
+      "profit_paise": 400
+    },
+    {
+      "id": "sample-005",
+      "name": "005-01-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-05",
+      "profit_paise": 500
+    },
+    {
+      "id": "sample-006",
+      "name": "006-01-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-06",
+      "profit_paise": 600
+    },
+    {
+      "id": "sample-007",
+      "name": "007-01-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-07",
+      "profit_paise": 700
+    },
+    {
+      "id": "sample-008",
+      "name": "008-01-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-08",
+      "profit_paise": 800
+    },
+    {
+      "id": "sample-009",
+      "name": "009-01-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-09",
+      "profit_paise": 900
+    },
+    {
+      "id": "sample-010",
+      "name": "010-01-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-10",
+      "profit_paise": 1000
+    },
+    {
+      "id": "sample-011",
+      "name": "011-01-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-11",
+      "profit_paise": 1100
+    },
+    {
+      "id": "sample-012",
+      "name": "012-01-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-12",
+      "profit_paise": 1200
+    },
+    {
+      "id": "sample-013",
+      "name": "013-01-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-13",
+      "profit_paise": 1300
     },
     {
-      "id": "12Icvn7naoShLAeUPDOx3xfgf7pGnG5FZ",
-      "name": "002-01-02.txt",
-      "url": "https://drive.google.com/file/d/12Icvn7naoShLAeUPDOx3xfgf7pGnG5FZ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Jan, Profit: Rs. 2\n"
+      "id": "sample-014",
+      "name": "014-01-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-14",
+      "profit_paise": 1400
     },
     {
-      "id": "1aRyHKjV_w3JrUzEF1QOOi5LmGgSsEW2e",
-      "name": "003-01-03.txt",
-      "url": "https://drive.google.com/file/d/1aRyHKjV_w3JrUzEF1QOOi5LmGgSsEW2e/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Jan, Profit: Rs. 3\n"
+      "id": "sample-015",
+      "name": "015-01-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-15",
+      "profit_paise": 1500
     },
     {
-      "id": "1bVvN5Swwcp_M-BkfcHIib2D1ignG9SDW",
-      "name": "004-01-04.txt",
-      "url": "https://drive.google.com/file/d/1bVvN5Swwcp_M-BkfcHIib2D1ignG9SDW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Jan, Profit: Rs. 4\n"
+      "id": "sample-016",
+      "name": "016-01-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-16",
+      "profit_paise": 1600
     },
     {
-      "id": "1-760lYJhdhFgoufRjk2z0X2xrjVzRy73",
-      "name": "005-01-05.txt",
-      "url": "https://drive.google.com/file/d/1-760lYJhdhFgoufRjk2z0X2xrjVzRy73/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Jan, Profit: Rs. 5\n"
+      "id": "sample-017",
+      "name": "017-01-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-17",
+      "profit_paise": 1700
     },
     {
-      "id": "1bs27o-EboHLTWwQ-_abNLniZ1CvUdrFw",
-      "name": "006-01-06.txt",
-      "url": "https://drive.google.com/file/d/1bs27o-EboHLTWwQ-_abNLniZ1CvUdrFw/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Jan, Profit: Rs. 6\n"
+      "id": "sample-018",
+      "name": "018-01-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-18",
+      "profit_paise": 1800
     },
     {
-      "id": "1-gmC48Bv7-Drt5msdJtKfGDQ1qZPYRCc",
-      "name": "007-01-07.txt",
-      "url": "https://drive.google.com/file/d/1-gmC48Bv7-Drt5msdJtKfGDQ1qZPYRCc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Jan, Profit: Rs. 7\n"
+      "id": "sample-019",
+      "name": "019-01-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-19",
+      "profit_paise": 1900
     },
     {
-      "id": "1iN9OX4XPzn7_0QKrN22nWjHXUL93TuUF",
-      "name": "008-01-08.txt",
-      "url": "https://drive.google.com/file/d/1iN9OX4XPzn7_0QKrN22nWjHXUL93TuUF/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Jan, Profit: Rs. 8\n"
+      "id": "sample-020",
+      "name": "020-01-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-20",
+      "profit_paise": 2000
     },
     {
-      "id": "1wE04IoszfDJyH-sP6vV6UP_DobqobWcn",
-      "name": "009-01-09.txt",
-      "url": "https://drive.google.com/file/d/1wE04IoszfDJyH-sP6vV6UP_DobqobWcn/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Jan, Profit: Rs. 9\n"
+      "id": "sample-021",
+      "name": "021-01-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-21",
+      "profit_paise": 2100
     },
     {
-      "id": "18unoXfYAEGt4XWPDo61hasF8IakSpzgY",
-      "name": "010-01-10.txt",
-      "url": "https://drive.google.com/file/d/18unoXfYAEGt4XWPDo61hasF8IakSpzgY/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Jan, Profit: Rs. 10\n"
+      "id": "sample-022",
+      "name": "022-01-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-22",
+      "profit_paise": 2200
     },
     {
-      "id": "135JCTuZEIt0N_siAobsWuoFYrmAK-VQY",
-      "name": "011-01-11.txt",
-      "url": "https://drive.google.com/file/d/135JCTuZEIt0N_siAobsWuoFYrmAK-VQY/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Jan, Profit: Rs. 11\n"
+      "id": "sample-023",
+      "name": "023-01-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-23",
+      "profit_paise": 2300
     },
     {
-      "id": "13DtlITMu_vPZMBW7a3q33j3t_tlXOrRT",
-      "name": "012-01-12.txt",
-      "url": "https://drive.google.com/file/d/13DtlITMu_vPZMBW7a3q33j3t_tlXOrRT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Jan, Profit: Rs. 12\n"
+      "id": "sample-024",
+      "name": "024-01-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-24",
+      "profit_paise": 2400
     },
     {
-      "id": "1GXDimi4M6cbRVj37I1Hsbg1KbGsUBiyt",
-      "name": "013-01-13.txt",
-      "url": "https://drive.google.com/file/d/1GXDimi4M6cbRVj37I1Hsbg1KbGsUBiyt/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Jan, Profit: Rs. 13\n"
+      "id": "sample-025",
+      "name": "025-01-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-25",
+      "profit_paise": 2500
     },
     {
-      "id": "1xb7RZYRGhl4hP1sJcR8xHHaBT6ZTe-d3",
-      "name": "014-01-14.txt",
-      "url": "https://drive.google.com/file/d/1xb7RZYRGhl4hP1sJcR8xHHaBT6ZTe-d3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Jan, Profit: Rs. 14\n"
+      "id": "sample-026",
+      "name": "026-01-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-26",
+      "profit_paise": 2600
     },
     {
-      "id": "1iiz8qdhqG-t1q-KDHto1Vj7bFVwX0Ibj",
-      "name": "015-01-15.txt",
-      "url": "https://drive.google.com/file/d/1iiz8qdhqG-t1q-KDHto1Vj7bFVwX0Ibj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Jan, Profit: Rs. 15\n"
+      "id": "sample-027",
+      "name": "027-01-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-27",
+      "profit_paise": 2700
     },
     {
-      "id": "1VUsehBYQDPWTlXXzGT7nozg8YGYAYskf",
-      "name": "016-01-16.txt",
-      "url": "https://drive.google.com/file/d/1VUsehBYQDPWTlXXzGT7nozg8YGYAYskf/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Jan, Profit: Rs. 16\n"
+      "id": "sample-028",
+      "name": "028-01-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-28",
+      "profit_paise": 2800
     },
     {
-      "id": "19KFet3i06VVqHKet8xdYfJsXZju3aFz-",
-      "name": "017-01-17.txt",
-      "url": "https://drive.google.com/file/d/19KFet3i06VVqHKet8xdYfJsXZju3aFz-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Jan, Profit: Rs. 17\n"
+      "id": "sample-029",
+      "name": "029-01-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-29",
+      "profit_paise": 2900
     },
     {
-      "id": "1pcKucOvhv4xJJE_tsIc-kSFQJaRLSoKp",
-      "name": "018-01-18.txt",
-      "url": "https://drive.google.com/file/d/1pcKucOvhv4xJJE_tsIc-kSFQJaRLSoKp/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Jan, Profit: Rs. 18\n"
+      "id": "sample-030",
+      "name": "030-01-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-30",
+      "profit_paise": 3000
     },
     {
-      "id": "16OOlJegln1EwWIPKUn2ys-luThCWUDd2",
-      "name": "019-01-19.txt",
-      "url": "https://drive.google.com/file/d/16OOlJegln1EwWIPKUn2ys-luThCWUDd2/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Jan, Profit: Rs. 19\n"
+      "id": "sample-031",
+      "name": "031-01-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-01-31",
+      "profit_paise": 3100
     },
     {
-      "id": "1uxfxWh_TlcUsgGnVqr5bOr06BPOCgNZT",
-      "name": "020-01-20.txt",
-      "url": "https://drive.google.com/file/d/1uxfxWh_TlcUsgGnVqr5bOr06BPOCgNZT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Jan, Profit: Rs. 20\n"
+      "id": "sample-032",
+      "name": "032-02-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-01",
+      "profit_paise": 3200
     },
     {
-      "id": "1Qkbx30zia_HMkJJdE8VMmMQ_fDE-8BfH",
-      "name": "021-01-21.txt",
-      "url": "https://drive.google.com/file/d/1Qkbx30zia_HMkJJdE8VMmMQ_fDE-8BfH/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Jan, Profit: Rs. 21\n"
+      "id": "sample-033",
+      "name": "033-02-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-02",
+      "profit_paise": 3300
     },
     {
-      "id": "18zroNjycR-T_STSKBoSniI8N9QSTvl2J",
-      "name": "022-01-22.txt",
-      "url": "https://drive.google.com/file/d/18zroNjycR-T_STSKBoSniI8N9QSTvl2J/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Jan, Profit: Rs. 22\n"
+      "id": "sample-034",
+      "name": "034-02-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-03",
+      "profit_paise": 3400
     },
     {
-      "id": "1-fWr2Y9YHrZwzYxZGwxcQj5MgoJWj3T_",
-      "name": "023-01-23.txt",
-      "url": "https://drive.google.com/file/d/1-fWr2Y9YHrZwzYxZGwxcQj5MgoJWj3T_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Jan, Profit: Rs. 23\n"
+      "id": "sample-035",
+      "name": "035-02-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-04",
+      "profit_paise": 3500
     },
     {
-      "id": "14t6YLLHHuOiWbyqedcU6BMjvK_qbWJNe",
-      "name": "024-01-24.txt",
-      "url": "https://drive.google.com/file/d/14t6YLLHHuOiWbyqedcU6BMjvK_qbWJNe/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Jan, Profit: Rs. 24\n"
+      "id": "sample-036",
+      "name": "036-02-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-05",
+      "profit_paise": 3600
     },
     {
-      "id": "1zFv0NZe5cbfo1rdSFzIIvrMAETI33ry8",
-      "name": "025-01-25.txt",
-      "url": "https://drive.google.com/file/d/1zFv0NZe5cbfo1rdSFzIIvrMAETI33ry8/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Jan, Profit: Rs. 25\n"
+      "id": "sample-037",
+      "name": "037-02-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-06",
+      "profit_paise": 3700
     },
     {
-      "id": "1jqRAus9rUus-262LD25Ctziei1OT5uoT",
-      "name": "026-01-26.txt",
-      "url": "https://drive.google.com/file/d/1jqRAus9rUus-262LD25Ctziei1OT5uoT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Jan, Profit: Rs. 26\n"
+      "id": "sample-038",
+      "name": "038-02-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-07",
+      "profit_paise": 3800
     },
     {
-      "id": "1iVPysTgWKlYgWgXZoM-qkmtgV_BpI4wg",
-      "name": "027-01-27.txt",
-      "url": "https://drive.google.com/file/d/1iVPysTgWKlYgWgXZoM-qkmtgV_BpI4wg/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Jan, Profit: Rs. 27\n"
+      "id": "sample-039",
+      "name": "039-02-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-08",
+      "profit_paise": 3900
     },
     {
-      "id": "1Sl-f0CvyG0Jrs6kFUqA_sgLHKmGqE7ay",
-      "name": "028-01-28.txt",
-      "url": "https://drive.google.com/file/d/1Sl-f0CvyG0Jrs6kFUqA_sgLHKmGqE7ay/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Jan, Profit: Rs. 28\n"
+      "id": "sample-040",
+      "name": "040-02-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-09",
+      "profit_paise": 4000
     },
     {
-      "id": "1yT1RlOXIFejPpGhxIscqEXO0i-eS9se_",
-      "name": "029-01-29.txt",
-      "url": "https://drive.google.com/file/d/1yT1RlOXIFejPpGhxIscqEXO0i-eS9se_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Jan, Profit: Rs. 29\n"
+      "id": "sample-041",
+      "name": "041-02-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-10",
+      "profit_paise": 4100
     },
     {
-      "id": "11K7EDaHqDUSNXidISBl5cWouXIde7pmC",
-      "name": "030-01-30.txt",
-      "url": "https://drive.google.com/file/d/11K7EDaHqDUSNXidISBl5cWouXIde7pmC/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Jan, Profit: Rs. 30\n"
+      "id": "sample-042",
+      "name": "042-02-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-11",
+      "profit_paise": 4200
     },
     {
-      "id": "1chiISc5wqFqFpQjylfO6YqQessBptFvD",
-      "name": "031-01-31.txt",
-      "url": "https://drive.google.com/file/d/1chiISc5wqFqFpQjylfO6YqQessBptFvD/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 Jan, Profit: Rs. 31\n"
+      "id": "sample-043",
+      "name": "043-02-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-12",
+      "profit_paise": 4300
     },
     {
-      "id": "1loLt5MpH15GIDvUKQbG5-F11c7YWz7KX",
-      "name": "032-02-01.txt",
-      "url": "https://drive.google.com/file/d/1loLt5MpH15GIDvUKQbG5-F11c7YWz7KX/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Feb, Profit: Rs. 32\n"
+      "id": "sample-044",
+      "name": "044-02-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-13",
+      "profit_paise": 4400
     },
     {
-      "id": "1n_7rDVvQXozUesV7Khrmmtk6GF279rGn",
-      "name": "033-02-02.txt",
-      "url": "https://drive.google.com/file/d/1n_7rDVvQXozUesV7Khrmmtk6GF279rGn/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Feb, Profit: Rs. 33\n"
+      "id": "sample-045",
+      "name": "045-02-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-14",
+      "profit_paise": 4500
     },
     {
-      "id": "1XIwjuLMPv_vEx89Xva39X-m7Ku-RZLN4",
-      "name": "034-02-03.txt",
-      "url": "https://drive.google.com/file/d/1XIwjuLMPv_vEx89Xva39X-m7Ku-RZLN4/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Feb, Profit: Rs. 34\n"
+      "id": "sample-046",
+      "name": "046-02-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-15",
+      "profit_paise": 4600
     },
     {
-      "id": "1lS-4AWb2Tw27u-VBJHUaScPKIWMYv3fq",
-      "name": "035-02-04.txt",
-      "url": "https://drive.google.com/file/d/1lS-4AWb2Tw27u-VBJHUaScPKIWMYv3fq/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Feb, Profit: Rs. 35\n"
+      "id": "sample-047",
+      "name": "047-02-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-16",
+      "profit_paise": 4700
     },
     {
-      "id": "1H0UacnUhWJAZy7Yedz1CoEEA6z9sp5ud",
-      "name": "036-02-05.txt",
-      "url": "https://drive.google.com/file/d/1H0UacnUhWJAZy7Yedz1CoEEA6z9sp5ud/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Feb, Profit: Rs. 36\n"
+      "id": "sample-048",
+      "name": "048-02-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-17",
+      "profit_paise": 4800
     },
     {
-      "id": "1NG39wy7qXOCOoPN0uk0XlDZ3yeJc4jqv",
-      "name": "037-02-06.txt",
-      "url": "https://drive.google.com/file/d/1NG39wy7qXOCOoPN0uk0XlDZ3yeJc4jqv/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Feb, Profit: Rs. 37\n"
+      "id": "sample-049",
+      "name": "049-02-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-18",
+      "profit_paise": 4900
     },
     {
-      "id": "13zu6YhgoWREdubosObvWunR923uvzpsD",
-      "name": "038-02-07.txt",
-      "url": "https://drive.google.com/file/d/13zu6YhgoWREdubosObvWunR923uvzpsD/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Feb, Profit: Rs. 38\n"
+      "id": "sample-050",
+      "name": "050-02-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-19",
+      "profit_paise": 5000
     },
     {
-      "id": "1ZaFM25u6MZ8OFripXCCwvOmSoozsKI2u",
-      "name": "039-02-08.txt",
-      "url": "https://drive.google.com/file/d/1ZaFM25u6MZ8OFripXCCwvOmSoozsKI2u/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Feb, Profit: Rs. 39\n"
+      "id": "sample-051",
+      "name": "051-02-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-20",
+      "profit_paise": 5100
     },
     {
-      "id": "1ThpuihdzMzNRViFI35L-S6JPs1IiOnt7",
-      "name": "040-02-09.txt",
-      "url": "https://drive.google.com/file/d/1ThpuihdzMzNRViFI35L-S6JPs1IiOnt7/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Feb, Profit: Rs. 40\n"
+      "id": "sample-052",
+      "name": "052-02-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-21",
+      "profit_paise": 5200
     },
     {
-      "id": "1cgq-FLK-2V12sM_dYE4QfJqW39OHDOEq",
-      "name": "041-02-10.txt",
-      "url": "https://drive.google.com/file/d/1cgq-FLK-2V12sM_dYE4QfJqW39OHDOEq/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Feb, Profit: Rs. 41\n"
+      "id": "sample-053",
+      "name": "053-02-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-22",
+      "profit_paise": 5300
     },
     {
-      "id": "10vx6zGuvH1IwSEElLUGG0jgk_I1zEGOr",
-      "name": "042-02-11.txt",
-      "url": "https://drive.google.com/file/d/10vx6zGuvH1IwSEElLUGG0jgk_I1zEGOr/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Feb, Profit: Rs. 42\n"
+      "id": "sample-054",
+      "name": "054-02-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-23",
+      "profit_paise": 5400
     },
     {
-      "id": "1e8nfP7GG1-HMHidUNMmhurQZXHVRvPeW",
-      "name": "043-02-12.txt",
-      "url": "https://drive.google.com/file/d/1e8nfP7GG1-HMHidUNMmhurQZXHVRvPeW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Feb, Profit: Rs. 43\n"
+      "id": "sample-055",
+      "name": "055-02-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-24",
+      "profit_paise": 5500
     },
     {
-      "id": "1fqOTF-1qvPoW7uuqsDEkoCKjovk_1eC4",
-      "name": "044-02-13.txt",
-      "url": "https://drive.google.com/file/d/1fqOTF-1qvPoW7uuqsDEkoCKjovk_1eC4/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Feb, Profit: Rs. 44\n"
+      "id": "sample-056",
+      "name": "056-02-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-25",
+      "profit_paise": 5600
     },
     {
-      "id": "1UzbZLLnKbbcok97T6IpqMHLIZq3hpu9e",
-      "name": "045-02-14.txt",
-      "url": "https://drive.google.com/file/d/1UzbZLLnKbbcok97T6IpqMHLIZq3hpu9e/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Feb, Profit: Rs. 45\n"
+      "id": "sample-057",
+      "name": "057-02-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-26",
+      "profit_paise": 5700
     },
     {
-      "id": "1j7OGu-WjsJT-bnQc5GmXDJE0kifVSSPc",
-      "name": "046-02-15.txt",
-      "url": "https://drive.google.com/file/d/1j7OGu-WjsJT-bnQc5GmXDJE0kifVSSPc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Feb, Profit: Rs. 46\n"
+      "id": "sample-058",
+      "name": "058-02-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-27",
+      "profit_paise": 5800
     },
     {
-      "id": "1eJjNVyxn9E8sKwcWoNAbjTfRT5m5CoVW",
-      "name": "047-02-16.txt",
-      "url": "https://drive.google.com/file/d/1eJjNVyxn9E8sKwcWoNAbjTfRT5m5CoVW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Feb, Profit: Rs. 47\n"
+      "id": "sample-059",
+      "name": "059-02-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-02-28",
+      "profit_paise": 5900
     },
     {
-      "id": "1LpaZXFwOw0FMu5lFV_BCvK7f_MsosM31",
-      "name": "048-02-17.txt",
-      "url": "https://drive.google.com/file/d/1LpaZXFwOw0FMu5lFV_BCvK7f_MsosM31/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Feb, Profit: Rs. 48\n"
+      "id": "sample-060",
+      "name": "060-03-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-01",
+      "profit_paise": 6000
     },
     {
-      "id": "1e0KG8kFJH2oeSM8-dEV2OL4I0Pw_Qsw2",
-      "name": "049-02-18.txt",
-      "url": "https://drive.google.com/file/d/1e0KG8kFJH2oeSM8-dEV2OL4I0Pw_Qsw2/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Feb, Profit: Rs. 49\n"
+      "id": "sample-061",
+      "name": "061-03-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-02",
+      "profit_paise": 6100
     },
     {
-      "id": "1hJBX0tWaKcod5pE4Bu5vCrNgL4ic5gw5",
-      "name": "050-02-19.txt",
-      "url": "https://drive.google.com/file/d/1hJBX0tWaKcod5pE4Bu5vCrNgL4ic5gw5/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Feb, Profit: Rs. 50\n"
+      "id": "sample-062",
+      "name": "062-03-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-03",
+      "profit_paise": 6200
     },
     {
-      "id": "1Smu9E7m0JNx_4sXWaDNdVJGh7ixV7-0E",
-      "name": "051-02-20.txt",
-      "url": "https://drive.google.com/file/d/1Smu9E7m0JNx_4sXWaDNdVJGh7ixV7-0E/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Feb, Profit: Rs. 51\n"
+      "id": "sample-063",
+      "name": "063-03-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-04",
+      "profit_paise": 6300
     },
     {
-      "id": "17YMgV6zYFSJ0KsLXjZWcItmJv9_liYJU",
-      "name": "052-02-21.txt",
-      "url": "https://drive.google.com/file/d/17YMgV6zYFSJ0KsLXjZWcItmJv9_liYJU/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Feb, Profit: Rs. 52\n"
+      "id": "sample-064",
+      "name": "064-03-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-05",
+      "profit_paise": 6400
     },
     {
-      "id": "14F-dPSEZm6hLQMBh9LIw2ol_e6Dob1zs",
-      "name": "053-02-22.txt",
-      "url": "https://drive.google.com/file/d/14F-dPSEZm6hLQMBh9LIw2ol_e6Dob1zs/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Feb, Profit: Rs. 53\n"
+      "id": "sample-065",
+      "name": "065-03-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-06",
+      "profit_paise": 6500
     },
     {
-      "id": "1a2urv_7WikiWjuq45NC8ZaeaojC0Ksni",
-      "name": "054-02-23.txt",
-      "url": "https://drive.google.com/file/d/1a2urv_7WikiWjuq45NC8ZaeaojC0Ksni/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Feb, Profit: Rs. 54\n"
+      "id": "sample-066",
+      "name": "066-03-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-07",
+      "profit_paise": 6600
     },
     {
-      "id": "1_Spoztr4FdjMu7vCjWw5qWkdgSKJ7mk2",
-      "name": "055-02-24.txt",
-      "url": "https://drive.google.com/file/d/1_Spoztr4FdjMu7vCjWw5qWkdgSKJ7mk2/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Feb, Profit: Rs. 55\n"
+      "id": "sample-067",
+      "name": "067-03-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-08",
+      "profit_paise": 6700
     },
     {
-      "id": "1tM_RHpkdRQV1NdCOKbU7pNTs5XcWEbF1",
-      "name": "056-02-25.txt",
-      "url": "https://drive.google.com/file/d/1tM_RHpkdRQV1NdCOKbU7pNTs5XcWEbF1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Feb, Profit: Rs. 56\n"
+      "id": "sample-068",
+      "name": "068-03-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-09",
+      "profit_paise": 6800
     },
     {
-      "id": "186XNSuO6lSo6tBETRJq08__O88oHmMMY",
-      "name": "057-02-26.txt",
-      "url": "https://drive.google.com/file/d/186XNSuO6lSo6tBETRJq08__O88oHmMMY/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Feb, Profit: Rs. 57\n"
+      "id": "sample-069",
+      "name": "069-03-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-10",
+      "profit_paise": 6900
     },
     {
-      "id": "1bRs9oDBphXFfcSWmdAcZWjbR02ntTlfK",
-      "name": "058-02-27.txt",
-      "url": "https://drive.google.com/file/d/1bRs9oDBphXFfcSWmdAcZWjbR02ntTlfK/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Feb, Profit: Rs. 58\n"
+      "id": "sample-070",
+      "name": "070-03-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-11",
+      "profit_paise": 7000
     },
     {
-      "id": "1S5ltu5O-0JgMoRKcC4bbwRZ_F0lBz4rZ",
-      "name": "059-02-28.txt",
-      "url": "https://drive.google.com/file/d/1S5ltu5O-0JgMoRKcC4bbwRZ_F0lBz4rZ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Feb, Profit: Rs. 59\n"
+      "id": "sample-071",
+      "name": "071-03-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-12",
+      "profit_paise": 7100
     },
     {
-      "id": "1XqwiKStkGPasUf4aSWuChJAZ0guGhqnD",
-      "name": "060-03-01.txt",
-      "url": "https://drive.google.com/file/d/1XqwiKStkGPasUf4aSWuChJAZ0guGhqnD/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Mar, Profit: Rs. 60\n"
+      "id": "sample-072",
+      "name": "072-03-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-13",
+      "profit_paise": 7200
     },
     {
-      "id": "1LPU1_3A27Wghg8Lm5DPGZDbILfM6LHAh",
-      "name": "061-03-02.txt",
-      "url": "https://drive.google.com/file/d/1LPU1_3A27Wghg8Lm5DPGZDbILfM6LHAh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Mar, Profit: Rs. 61\n"
+      "id": "sample-073",
+      "name": "073-03-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-14",
+      "profit_paise": 7300
     },
     {
-      "id": "15FRpysRw9diyhJlnB-q068GN69HE-jSy",
-      "name": "062-03-03.txt",
-      "url": "https://drive.google.com/file/d/15FRpysRw9diyhJlnB-q068GN69HE-jSy/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Mar, Profit: Rs. 62\n"
+      "id": "sample-074",
+      "name": "074-03-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-15",
+      "profit_paise": 7400
     },
     {
-      "id": "1ipqDcf6H4KdWzzxXzYnVMbx0-2nurkEC",
-      "name": "063-03-04.txt",
-      "url": "https://drive.google.com/file/d/1ipqDcf6H4KdWzzxXzYnVMbx0-2nurkEC/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Mar, Profit: Rs. 63\n"
+      "id": "sample-075",
+      "name": "075-03-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-16",
+      "profit_paise": 7500
     },
     {
-      "id": "13svmYMU8MkOzD3yBkxrR8Pwg5SNizZYR",
-      "name": "064-03-05.txt",
-      "url": "https://drive.google.com/file/d/13svmYMU8MkOzD3yBkxrR8Pwg5SNizZYR/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Mar, Profit: Rs. 64\n"
+      "id": "sample-076",
+      "name": "076-03-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-17",
+      "profit_paise": 7600
     },
     {
-      "id": "1aRWooCL2qgZ35A21n9VYdzHOQ736bry9",
-      "name": "065-03-06.txt",
-      "url": "https://drive.google.com/file/d/1aRWooCL2qgZ35A21n9VYdzHOQ736bry9/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Mar, Profit: Rs. 65\n"
+      "id": "sample-077",
+      "name": "077-03-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-18",
+      "profit_paise": 7700
     },
     {
-      "id": "1Rf9krhdTPyYYxAusWazM1_xKELjsjEVz",
-      "name": "066-03-07.txt",
-      "url": "https://drive.google.com/file/d/1Rf9krhdTPyYYxAusWazM1_xKELjsjEVz/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Mar, Profit: Rs. 66\n"
+      "id": "sample-078",
+      "name": "078-03-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-19",
+      "profit_paise": 7800
     },
     {
-      "id": "1B5ePh7lR-udmhWTYCbkk8xP11WCaelri",
-      "name": "067-03-08.txt",
-      "url": "https://drive.google.com/file/d/1B5ePh7lR-udmhWTYCbkk8xP11WCaelri/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Mar, Profit: Rs. 67\n"
+      "id": "sample-079",
+      "name": "079-03-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-20",
+      "profit_paise": 7900
     },
     {
-      "id": "12YHnZYeqmBnKm3Z-fJjeepDZgUnfb2p8",
-      "name": "068-03-09.txt",
-      "url": "https://drive.google.com/file/d/12YHnZYeqmBnKm3Z-fJjeepDZgUnfb2p8/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Mar, Profit: Rs. 68\n"
+      "id": "sample-080",
+      "name": "080-03-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-21",
+      "profit_paise": 8000
     },
     {
-      "id": "17YBdXqYo2GxTxrr9pdKZBGkX231wzgu7",
-      "name": "069-03-10.txt",
-      "url": "https://drive.google.com/file/d/17YBdXqYo2GxTxrr9pdKZBGkX231wzgu7/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Mar, Profit: Rs. 69\n"
+      "id": "sample-081",
+      "name": "081-03-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-22",
+      "profit_paise": 8100
     },
     {
-      "id": "1_fNc0ghkbmFoXogEUlCn8QX93ODdzvQQ",
-      "name": "070-03-11.txt",
-      "url": "https://drive.google.com/file/d/1_fNc0ghkbmFoXogEUlCn8QX93ODdzvQQ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Mar, Profit: Rs. 70\n"
+      "id": "sample-082",
+      "name": "082-03-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-23",
+      "profit_paise": 8200
     },
     {
-      "id": "1bX3OTRH48I0_1k4DilHqN3Mz2xDsh55r",
-      "name": "071-03-12.txt",
-      "url": "https://drive.google.com/file/d/1bX3OTRH48I0_1k4DilHqN3Mz2xDsh55r/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Mar, Profit: Rs. 71\n"
+      "id": "sample-083",
+      "name": "083-03-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-24",
+      "profit_paise": 8300
     },
     {
-      "id": "1BslBVuSUtumonqiz5w7zRbqQCSRdvkA1",
-      "name": "072-03-13.txt",
-      "url": "https://drive.google.com/file/d/1BslBVuSUtumonqiz5w7zRbqQCSRdvkA1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Mar, Profit: Rs. 72\n"
+      "id": "sample-084",
+      "name": "084-03-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-25",
+      "profit_paise": 8400
     },
     {
-      "id": "1BB8giuFKtEvhoNEz5W-oXIfoktnvvVIp",
-      "name": "073-03-14.txt",
-      "url": "https://drive.google.com/file/d/1BB8giuFKtEvhoNEz5W-oXIfoktnvvVIp/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Mar, Profit: Rs. 73\n"
+      "id": "sample-085",
+      "name": "085-03-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-26",
+      "profit_paise": 8500
     },
     {
-      "id": "1wtTxq6qFr97jtRerHs-Q0G2c9NiU_Bne",
-      "name": "074-03-15.txt",
-      "url": "https://drive.google.com/file/d/1wtTxq6qFr97jtRerHs-Q0G2c9NiU_Bne/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Mar, Profit: Rs. 74\n"
+      "id": "sample-086",
+      "name": "086-03-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-27",
+      "profit_paise": 8600
     },
     {
-      "id": "1corsR-BTFmvXEXvmpwQ3rrsAOo6oSF_t",
-      "name": "075-03-16.txt",
-      "url": "https://drive.google.com/file/d/1corsR-BTFmvXEXvmpwQ3rrsAOo6oSF_t/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Mar, Profit: Rs. 75\n"
+      "id": "sample-087",
+      "name": "087-03-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-28",
+      "profit_paise": 8700
     },
     {
-      "id": "1PB7OvXDTSw2dMn3rYh20w0WEGmxnoWp5",
-      "name": "076-03-17.txt",
-      "url": "https://drive.google.com/file/d/1PB7OvXDTSw2dMn3rYh20w0WEGmxnoWp5/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Mar, Profit: Rs. 76\n"
+      "id": "sample-088",
+      "name": "088-03-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-29",
+      "profit_paise": 8800
     },
     {
-      "id": "14FINIqwkI9YTBksoTvCURCi7je9smTF0",
-      "name": "077-03-18.txt",
-      "url": "https://drive.google.com/file/d/14FINIqwkI9YTBksoTvCURCi7je9smTF0/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Mar, Profit: Rs. 77\n"
+      "id": "sample-089",
+      "name": "089-03-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-30",
+      "profit_paise": 8900
     },
     {
-      "id": "1qEgPNUxoGfUOFsAc6e9FPA89qjzG9_q6",
-      "name": "078-03-19.txt",
-      "url": "https://drive.google.com/file/d/1qEgPNUxoGfUOFsAc6e9FPA89qjzG9_q6/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Mar, Profit: Rs. 78\n"
+      "id": "sample-090",
+      "name": "090-03-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-03-31",
+      "profit_paise": 9000
     },
     {
-      "id": "1kYgadyPgDDRUo2sDSJ6yQDQtk4HkFYij",
-      "name": "079-03-20.txt",
-      "url": "https://drive.google.com/file/d/1kYgadyPgDDRUo2sDSJ6yQDQtk4HkFYij/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Mar, Profit: Rs. 79\n"
+      "id": "sample-091",
+      "name": "091-04-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-01",
+      "profit_paise": 9100
     },
     {
-      "id": "1_CY9nJMlZaq8BVjz0MLlBfNKrH19m0x0",
-      "name": "080-03-21.txt",
-      "url": "https://drive.google.com/file/d/1_CY9nJMlZaq8BVjz0MLlBfNKrH19m0x0/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Mar, Profit: Rs. 80\n"
+      "id": "sample-092",
+      "name": "092-04-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-02",
+      "profit_paise": 9200
     },
     {
-      "id": "1PVzqd6Nzg97-j_uuUDXilLfZGawvrHek",
-      "name": "081-03-22.txt",
-      "url": "https://drive.google.com/file/d/1PVzqd6Nzg97-j_uuUDXilLfZGawvrHek/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Mar, Profit: Rs. 81\n"
+      "id": "sample-093",
+      "name": "093-04-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-03",
+      "profit_paise": 9300
     },
     {
-      "id": "1kk-sYYLFGiCNekoTcJ10UhEzXGQ_pbrR",
-      "name": "082-03-23.txt",
-      "url": "https://drive.google.com/file/d/1kk-sYYLFGiCNekoTcJ10UhEzXGQ_pbrR/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Mar, Profit: Rs. 82\n"
+      "id": "sample-094",
+      "name": "094-04-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-04",
+      "profit_paise": 9400
     },
     {
-      "id": "1nV_47DHDI3ErAIfQKbIHCLN0yOyPkpfh",
-      "name": "083-03-24.txt",
-      "url": "https://drive.google.com/file/d/1nV_47DHDI3ErAIfQKbIHCLN0yOyPkpfh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Mar, Profit: Rs. 83\n"
+      "id": "sample-095",
+      "name": "095-04-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-05",
+      "profit_paise": 9500
     },
     {
-      "id": "1FyWhyPIVPo2b-Pn66Dl2_RyEpSlDGJct",
-      "name": "084-03-25.txt",
-      "url": "https://drive.google.com/file/d/1FyWhyPIVPo2b-Pn66Dl2_RyEpSlDGJct/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Mar, Profit: Rs. 84\n"
+      "id": "sample-096",
+      "name": "096-04-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-06",
+      "profit_paise": 9600
     },
     {
-      "id": "1fDCHGk8mFYScicOJd9zHOgVKFLEzIogt",
-      "name": "085-03-26.txt",
-      "url": "https://drive.google.com/file/d/1fDCHGk8mFYScicOJd9zHOgVKFLEzIogt/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Mar, Profit: Rs. 85\n"
+      "id": "sample-097",
+      "name": "097-04-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-07",
+      "profit_paise": 9700
     },
     {
-      "id": "13rGEt7dZ9FqXZd2Nol0_K1LpKiFRnQt_",
-      "name": "086-03-27.txt",
-      "url": "https://drive.google.com/file/d/13rGEt7dZ9FqXZd2Nol0_K1LpKiFRnQt_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Mar, Profit: Rs. 86\n"
+      "id": "sample-098",
+      "name": "098-04-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-08",
+      "profit_paise": 9800
     },
     {
-      "id": "1yDR0PAvRCowvbdIQGZM1IYc90d-WXd1g",
-      "name": "087-03-28.txt",
-      "url": "https://drive.google.com/file/d/1yDR0PAvRCowvbdIQGZM1IYc90d-WXd1g/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Mar, Profit: Rs. 87\n"
+      "id": "sample-099",
+      "name": "099-04-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-09",
+      "profit_paise": 9900
     },
     {
-      "id": "1oV4E0YDCjXVNNaAj0V59Y_NfKbG7op1n",
-      "name": "088-03-29.txt",
-      "url": "https://drive.google.com/file/d/1oV4E0YDCjXVNNaAj0V59Y_NfKbG7op1n/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Mar, Profit: Rs. 88\n"
+      "id": "sample-100",
+      "name": "100-04-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-10",
+      "profit_paise": 10000
     },
     {
-      "id": "1O2QvzIV5tXm1gv01_lWsRXZXJHZVdcRN",
-      "name": "089-03-30.txt",
-      "url": "https://drive.google.com/file/d/1O2QvzIV5tXm1gv01_lWsRXZXJHZVdcRN/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Mar, Profit: Rs. 89\n"
+      "id": "sample-101",
+      "name": "101-04-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-11",
+      "profit_paise": 10100
     },
     {
-      "id": "1oebTRggtB9k4Rq3LzNILfd2pv4IpIXm9",
-      "name": "090-03-31.txt",
-      "url": "https://drive.google.com/file/d/1oebTRggtB9k4Rq3LzNILfd2pv4IpIXm9/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 Mar, Profit: Rs. 90\n"
+      "id": "sample-102",
+      "name": "102-04-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-12",
+      "profit_paise": 10200
     },
     {
-      "id": "1PYIzqDWAau50ormJYJaT4LUcNxvYyZrT",
-      "name": "091-04-01.txt",
-      "url": "https://drive.google.com/file/d/1PYIzqDWAau50ormJYJaT4LUcNxvYyZrT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Apr, Profit: Rs. 91\n"
+      "id": "sample-103",
+      "name": "103-04-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-13",
+      "profit_paise": 10300
     },
     {
-      "id": "1wxXupTMu8CbfXhkN5jJakKKI3mPkXplc",
-      "name": "092-04-02.txt",
-      "url": "https://drive.google.com/file/d/1wxXupTMu8CbfXhkN5jJakKKI3mPkXplc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Apr, Profit: Rs. 92\n"
+      "id": "sample-104",
+      "name": "104-04-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-14",
+      "profit_paise": 10400
     },
     {
-      "id": "1op8L3zIIEILXfQ6l5LMG-9-ojs9v1mwh",
-      "name": "093-04-03.txt",
-      "url": "https://drive.google.com/file/d/1op8L3zIIEILXfQ6l5LMG-9-ojs9v1mwh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Apr, Profit: Rs. 93\n"
+      "id": "sample-105",
+      "name": "105-04-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-15",
+      "profit_paise": 10500
     },
     {
-      "id": "1sJhLH1eELyfzE4GId2opUzQfvbZ-L0Cv",
-      "name": "094-04-04.txt",
-      "url": "https://drive.google.com/file/d/1sJhLH1eELyfzE4GId2opUzQfvbZ-L0Cv/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Apr, Profit: Rs. 94\n"
+      "id": "sample-106",
+      "name": "106-04-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-16",
+      "profit_paise": 10600
     },
     {
-      "id": "1mYuJxUh2RgZwZ--Ae_auQC3mK4dJslxd",
-      "name": "095-04-05.txt",
-      "url": "https://drive.google.com/file/d/1mYuJxUh2RgZwZ--Ae_auQC3mK4dJslxd/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Apr, Profit: Rs. 95\n"
+      "id": "sample-107",
+      "name": "107-04-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-17",
+      "profit_paise": 10700
     },
     {
-      "id": "1b1_MT3dywATFbO9f9_uANo3XDOdo3RmG",
-      "name": "096-04-06.txt",
-      "url": "https://drive.google.com/file/d/1b1_MT3dywATFbO9f9_uANo3XDOdo3RmG/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Apr, Profit: Rs. 96\n"
+      "id": "sample-108",
+      "name": "108-04-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-18",
+      "profit_paise": 10800
     },
     {
-      "id": "1efBlNUOBi4o0F1cy65quyme74TUhHLMk",
-      "name": "097-04-07.txt",
-      "url": "https://drive.google.com/file/d/1efBlNUOBi4o0F1cy65quyme74TUhHLMk/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Apr, Profit: Rs. 97\n"
+      "id": "sample-109",
+      "name": "109-04-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-19",
+      "profit_paise": 10900
     },
     {
-      "id": "1ytjdQ1K12sv133Tr3x3cagMpRCSeQ2De",
-      "name": "098-04-08.txt",
-      "url": "https://drive.google.com/file/d/1ytjdQ1K12sv133Tr3x3cagMpRCSeQ2De/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Apr, Profit: Rs. 98\n"
+      "id": "sample-110",
+      "name": "110-04-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-20",
+      "profit_paise": 11000
     },
     {
-      "id": "1zpsf9UOw_tfiQooEccxcSS0xJS7DmjGr",
-      "name": "099-04-09.txt",
-      "url": "https://drive.google.com/file/d/1zpsf9UOw_tfiQooEccxcSS0xJS7DmjGr/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Apr, Profit: Rs. 99\n"
+      "id": "sample-111",
+      "name": "111-04-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-21",
+      "profit_paise": 11100
     },
     {
-      "id": "14NX-G5lVk04lUbm5yL-hQND54bbO7Yxm",
-      "name": "100-04-10.txt",
-      "url": "https://drive.google.com/file/d/14NX-G5lVk04lUbm5yL-hQND54bbO7Yxm/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Apr, Profit: Rs. 100\n"
+      "id": "sample-112",
+      "name": "112-04-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-22",
+      "profit_paise": 11200
     },
     {
-      "id": "1_5R7pn90Lj83CLW3hfwBjexFpk5-CsXl",
-      "name": "101-04-11.txt",
-      "url": "https://drive.google.com/file/d/1_5R7pn90Lj83CLW3hfwBjexFpk5-CsXl/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Apr, Profit: Rs. 101\n"
+      "id": "sample-113",
+      "name": "113-04-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-23",
+      "profit_paise": 11300
     },
     {
-      "id": "18GrZgKB5AY1uNAZaYWvbDhPvzF66YbjE",
-      "name": "102-04-12.txt",
-      "url": "https://drive.google.com/file/d/18GrZgKB5AY1uNAZaYWvbDhPvzF66YbjE/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Apr, Profit: Rs. 102\n"
+      "id": "sample-114",
+      "name": "114-04-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-24",
+      "profit_paise": 11400
     },
     {
-      "id": "15Ff7tLAYQYNEdAXxJrwHUpf-ojHwJUqW",
-      "name": "103-04-13.txt",
-      "url": "https://drive.google.com/file/d/15Ff7tLAYQYNEdAXxJrwHUpf-ojHwJUqW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Apr, Profit: Rs. 103\n"
+      "id": "sample-115",
+      "name": "115-04-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-25",
+      "profit_paise": 11500
     },
     {
-      "id": "1KXcp-hDaudyTjohX5IciFKsh5Qg1ZJn9",
-      "name": "104-04-14.txt",
-      "url": "https://drive.google.com/file/d/1KXcp-hDaudyTjohX5IciFKsh5Qg1ZJn9/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Apr, Profit: Rs. 104\n"
+      "id": "sample-116",
+      "name": "116-04-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-26",
+      "profit_paise": 11600
     },
     {
-      "id": "12WPs7tLBxAUW6ySQj5bhL2j3czYfo5ZQ",
-      "name": "105-04-15.txt",
-      "url": "https://drive.google.com/file/d/12WPs7tLBxAUW6ySQj5bhL2j3czYfo5ZQ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Apr, Profit: Rs. 105\n"
+      "id": "sample-117",
+      "name": "117-04-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-27",
+      "profit_paise": 11700
     },
     {
-      "id": "1RFcJ0sbsI8hlWj8FFpCaH6RnsVdzlEv1",
-      "name": "106-04-16.txt",
-      "url": "https://drive.google.com/file/d/1RFcJ0sbsI8hlWj8FFpCaH6RnsVdzlEv1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Apr, Profit: Rs. 106\n"
+      "id": "sample-118",
+      "name": "118-04-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-28",
+      "profit_paise": 11800
     },
     {
-      "id": "19hADY6lw4GHqNXagYFdHJFeTf0N1HM05",
-      "name": "107-04-17.txt",
-      "url": "https://drive.google.com/file/d/19hADY6lw4GHqNXagYFdHJFeTf0N1HM05/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Apr, Profit: Rs. 107\n"
+      "id": "sample-119",
+      "name": "119-04-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-29",
+      "profit_paise": 11900
     },
     {
-      "id": "10oS8tFqKzHX64O1O1SHHNs39xqhoZpuQ",
-      "name": "108-04-18.txt",
-      "url": "https://drive.google.com/file/d/10oS8tFqKzHX64O1O1SHHNs39xqhoZpuQ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Apr, Profit: Rs. 108\n"
+      "id": "sample-120",
+      "name": "120-04-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-04-30",
+      "profit_paise": 12000
     },
     {
-      "id": "1mjthRIakynwFBQaKfxztH-TugQ3ayB2L",
-      "name": "109-04-19.txt",
-      "url": "https://drive.google.com/file/d/1mjthRIakynwFBQaKfxztH-TugQ3ayB2L/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Apr, Profit: Rs. 109\n"
+      "id": "sample-121",
+      "name": "121-05-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-01",
+      "profit_paise": 12100
     },
     {
-      "id": "16q44A8zgiqwibpRcCOqWi5BGDEJv0m2c",
-      "name": "110-04-20.txt",
-      "url": "https://drive.google.com/file/d/16q44A8zgiqwibpRcCOqWi5BGDEJv0m2c/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Apr, Profit: Rs. 110\n"
+      "id": "sample-122",
+      "name": "122-05-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-02",
+      "profit_paise": 12200
     },
     {
-      "id": "11QUShgABzsDVzmubaaDM98xRE0vTB6Hj",
-      "name": "111-04-21.txt",
-      "url": "https://drive.google.com/file/d/11QUShgABzsDVzmubaaDM98xRE0vTB6Hj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Apr, Profit: Rs. 111\n"
+      "id": "sample-123",
+      "name": "123-05-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-03",
+      "profit_paise": 12300
     },
     {
-      "id": "1i_kluw0PqhngoDsjR2GRNEMm_OgEASie",
-      "name": "112-04-22.txt",
-      "url": "https://drive.google.com/file/d/1i_kluw0PqhngoDsjR2GRNEMm_OgEASie/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Apr, Profit: Rs. 112\n"
+      "id": "sample-124",
+      "name": "124-05-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-04",
+      "profit_paise": 12400
     },
     {
-      "id": "17Fy5ECQPJf6VtZ-6FTSNRDgUsrueDD4J",
-      "name": "113-04-23.txt",
-      "url": "https://drive.google.com/file/d/17Fy5ECQPJf6VtZ-6FTSNRDgUsrueDD4J/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Apr, Profit: Rs. 113\n"
+      "id": "sample-125",
+      "name": "125-05-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-05",
+      "profit_paise": 12500
     },
     {
-      "id": "1NbRL-xk5-qEbMAibOzxXFnBO7Q5e-n99",
-      "name": "114-04-24.txt",
-      "url": "https://drive.google.com/file/d/1NbRL-xk5-qEbMAibOzxXFnBO7Q5e-n99/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Apr, Profit: Rs. 114\n"
+      "id": "sample-126",
+      "name": "126-05-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-06",
+      "profit_paise": 12600
     },
     {
-      "id": "1C796ihNo-udc_OEx6SiMMd59auJ7Q8Bc",
-      "name": "115-04-25.txt",
-      "url": "https://drive.google.com/file/d/1C796ihNo-udc_OEx6SiMMd59auJ7Q8Bc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Apr, Profit: Rs. 115\n"
+      "id": "sample-127",
+      "name": "127-05-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-07",
+      "profit_paise": 12700
     },
     {
-      "id": "1HHGfxgFIq0xHd6Kl83sM_G_aUY_ZmzjT",
-      "name": "116-04-26.txt",
-      "url": "https://drive.google.com/file/d/1HHGfxgFIq0xHd6Kl83sM_G_aUY_ZmzjT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Apr, Profit: Rs. 116\n"
+      "id": "sample-128",
+      "name": "128-05-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-08",
+      "profit_paise": 12800
     },
     {
-      "id": "1bIvbNDASpy_S33TEUNOS9bckc-BPd0U-",
-      "name": "117-04-27.txt",
-      "url": "https://drive.google.com/file/d/1bIvbNDASpy_S33TEUNOS9bckc-BPd0U-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Apr, Profit: Rs. 117\n"
+      "id": "sample-129",
+      "name": "129-05-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-09",
+      "profit_paise": 12900
     },
     {
-      "id": "1lcZLE-DZmGLIbfWXh3s9CweARpav4ZTQ",
-      "name": "118-04-28.txt",
-      "url": "https://drive.google.com/file/d/1lcZLE-DZmGLIbfWXh3s9CweARpav4ZTQ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Apr, Profit: Rs. 118\n"
+      "id": "sample-130",
+      "name": "130-05-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-10",
+      "profit_paise": 13000
     },
     {
-      "id": "1WWQYOp-IoGlT3nEhUvxfN5iITTFdWeuo",
-      "name": "119-04-29.txt",
-      "url": "https://drive.google.com/file/d/1WWQYOp-IoGlT3nEhUvxfN5iITTFdWeuo/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Apr, Profit: Rs. 119\n"
+      "id": "sample-131",
+      "name": "131-05-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-11",
+      "profit_paise": 13100
     },
     {
-      "id": "1KidC8Njgz3HDiCumAi3cUo53Tg_9Ml9h",
-      "name": "120-04-30.txt",
-      "url": "https://drive.google.com/file/d/1KidC8Njgz3HDiCumAi3cUo53Tg_9Ml9h/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Apr, Profit: Rs. 120\n"
+      "id": "sample-132",
+      "name": "132-05-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-12",
+      "profit_paise": 13200
     },
     {
-      "id": "1uirb0qB6sUOeZuTaLtXni8MQ3wNS7TGw",
-      "name": "121-05-01.txt",
-      "url": "https://drive.google.com/file/d/1uirb0qB6sUOeZuTaLtXni8MQ3wNS7TGw/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 May, Profit: Rs. 121\n"
+      "id": "sample-133",
+      "name": "133-05-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-13",
+      "profit_paise": 13300
     },
     {
-      "id": "1CX9k8ynJjvYjRUkhgn6EO2q6WZw-Jd4B",
-      "name": "122-05-02.txt",
-      "url": "https://drive.google.com/file/d/1CX9k8ynJjvYjRUkhgn6EO2q6WZw-Jd4B/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 May, Profit: Rs. 122\n"
+      "id": "sample-134",
+      "name": "134-05-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-14",
+      "profit_paise": 13400
     },
     {
-      "id": "1n9O3IfbQyMt6gdQoQpG1jFeA3r1cFnKG",
-      "name": "123-05-03.txt",
-      "url": "https://drive.google.com/file/d/1n9O3IfbQyMt6gdQoQpG1jFeA3r1cFnKG/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 May, Profit: Rs. 123\n"
+      "id": "sample-135",
+      "name": "135-05-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-15",
+      "profit_paise": 13500
     },
     {
-      "id": "11I1Lv9Ikq79XWYdZIg0FKofGEBkfsrJS",
-      "name": "124-05-04.txt",
-      "url": "https://drive.google.com/file/d/11I1Lv9Ikq79XWYdZIg0FKofGEBkfsrJS/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 May, Profit: Rs. 124\n"
+      "id": "sample-136",
+      "name": "136-05-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-16",
+      "profit_paise": 13600
     },
     {
-      "id": "1aaiGjGVJmNuRIYsyS3z2Kuakqc26qPL1",
-      "name": "125-05-05.txt",
-      "url": "https://drive.google.com/file/d/1aaiGjGVJmNuRIYsyS3z2Kuakqc26qPL1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 May, Profit: Rs. 125\n"
+      "id": "sample-137",
+      "name": "137-05-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-17",
+      "profit_paise": 13700
     },
     {
-      "id": "1uOUNLuTGH9eIRqmZxQ5VQQlqKHrJt4il",
-      "name": "126-05-06.txt",
-      "url": "https://drive.google.com/file/d/1uOUNLuTGH9eIRqmZxQ5VQQlqKHrJt4il/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 May, Profit: Rs. 126\n"
+      "id": "sample-138",
+      "name": "138-05-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-18",
+      "profit_paise": 13800
     },
     {
-      "id": "1yPQt-YGy5atV5-BPRu0L9T-1hhr5RIMm",
-      "name": "127-05-07.txt",
-      "url": "https://drive.google.com/file/d/1yPQt-YGy5atV5-BPRu0L9T-1hhr5RIMm/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 May, Profit: Rs. 127\n"
+      "id": "sample-139",
+      "name": "139-05-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-19",
+      "profit_paise": 13900
     },
     {
-      "id": "1N31LetB1yW1px77qH-uzsCHghjy7vVA7",
-      "name": "128-05-08.txt",
-      "url": "https://drive.google.com/file/d/1N31LetB1yW1px77qH-uzsCHghjy7vVA7/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 May, Profit: Rs. 128\n"
+      "id": "sample-140",
+      "name": "140-05-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-20",
+      "profit_paise": 14000
     },
     {
-      "id": "1H4nErWNoZZAw9BgoILxOEi70CKAL-zny",
-      "name": "129-05-09.txt",
-      "url": "https://drive.google.com/file/d/1H4nErWNoZZAw9BgoILxOEi70CKAL-zny/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 May, Profit: Rs. 129\n"
+      "id": "sample-141",
+      "name": "141-05-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-21",
+      "profit_paise": 14100
     },
     {
-      "id": "1vxovqVZviEqZVpBFCLCP5oRsABF6LMWK",
-      "name": "130-05-10.txt",
-      "url": "https://drive.google.com/file/d/1vxovqVZviEqZVpBFCLCP5oRsABF6LMWK/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 May, Profit: Rs. 130\n"
+      "id": "sample-142",
+      "name": "142-05-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-22",
+      "profit_paise": 14200
     },
     {
-      "id": "1VDEOWpJjSivrQ47-PBXcgCSB5sKyazgX",
-      "name": "131-05-11.txt",
-      "url": "https://drive.google.com/file/d/1VDEOWpJjSivrQ47-PBXcgCSB5sKyazgX/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 May, Profit: Rs. 131\n"
+      "id": "sample-143",
+      "name": "143-05-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-23",
+      "profit_paise": 14300
     },
     {
-      "id": "1VExFyJ7w0POMYJ7H0wzSu8MKyu3WZK5i",
-      "name": "132-05-12.txt",
-      "url": "https://drive.google.com/file/d/1VExFyJ7w0POMYJ7H0wzSu8MKyu3WZK5i/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 May, Profit: Rs. 132\n"
+      "id": "sample-144",
+      "name": "144-05-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-24",
+      "profit_paise": 14400
     },
     {
-      "id": "1iJaCZ8J30dZc9v9qyK_QWsHKvnhKHlpJ",
-      "name": "133-05-13.txt",
-      "url": "https://drive.google.com/file/d/1iJaCZ8J30dZc9v9qyK_QWsHKvnhKHlpJ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 May, Profit: Rs. 133\n"
+      "id": "sample-145",
+      "name": "145-05-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-25",
+      "profit_paise": 14500
     },
     {
-      "id": "1IaHWnzmAwFcRF6U3HjFbvSUIr9lHMRoM",
-      "name": "134-05-14.txt",
-      "url": "https://drive.google.com/file/d/1IaHWnzmAwFcRF6U3HjFbvSUIr9lHMRoM/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 May, Profit: Rs. 134\n"
+      "id": "sample-146",
+      "name": "146-05-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-26",
+      "profit_paise": 14600
     },
     {
-      "id": "1_nWCsoOF4INV1_n_1rD_O0a_EZMea7EJ",
-      "name": "135-05-15.txt",
-      "url": "https://drive.google.com/file/d/1_nWCsoOF4INV1_n_1rD_O0a_EZMea7EJ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 May, Profit: Rs. 135\n"
+      "id": "sample-147",
+      "name": "147-05-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-27",
+      "profit_paise": 14700
     },
     {
-      "id": "1n75mnwrtuwZWTPXsGHpa1tKcCD7TWKp3",
-      "name": "136-05-16.txt",
-      "url": "https://drive.google.com/file/d/1n75mnwrtuwZWTPXsGHpa1tKcCD7TWKp3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 May, Profit: Rs. 136\n"
+      "id": "sample-148",
+      "name": "148-05-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-28",
+      "profit_paise": 14800
     },
     {
-      "id": "1_JRIy6LhW5X44Wb-kVNSPcqeCixCmaul",
-      "name": "137-05-17.txt",
-      "url": "https://drive.google.com/file/d/1_JRIy6LhW5X44Wb-kVNSPcqeCixCmaul/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 May, Profit: Rs. 137\n"
+      "id": "sample-149",
+      "name": "149-05-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-29",
+      "profit_paise": 14900
     },
     {
-      "id": "1adqMPMppYxrQ9QOHARFCrJDjCD_Fbr46",
-      "name": "138-05-18.txt",
-      "url": "https://drive.google.com/file/d/1adqMPMppYxrQ9QOHARFCrJDjCD_Fbr46/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 May, Profit: Rs. 138\n"
+      "id": "sample-150",
+      "name": "150-05-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-30",
+      "profit_paise": 15000
     },
     {
-      "id": "1KsKoeDeGKfUrk3wxyOhCp7mpDriJxwx3",
-      "name": "139-05-19.txt",
-      "url": "https://drive.google.com/file/d/1KsKoeDeGKfUrk3wxyOhCp7mpDriJxwx3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 May, Profit: Rs. 139\n"
+      "id": "sample-151",
+      "name": "151-05-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-05-31",
+      "profit_paise": 15100
     },
     {
-      "id": "1FQ_oEHtA1wy3pQ59l9V16qRI6-Rcg2ef",
-      "name": "140-05-20.txt",
-      "url": "https://drive.google.com/file/d/1FQ_oEHtA1wy3pQ59l9V16qRI6-Rcg2ef/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 May, Profit: Rs. 140\n"
+      "id": "sample-152",
+      "name": "152-06-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-01",
+      "profit_paise": 15200
     },
     {
-      "id": "1ksibffuYlnkkbobUSVSooska6tToRFou",
-      "name": "141-05-21.txt",
-      "url": "https://drive.google.com/file/d/1ksibffuYlnkkbobUSVSooska6tToRFou/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 May, Profit: Rs. 141\n"
+      "id": "sample-153",
+      "name": "153-06-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-02",
+      "profit_paise": 15300
     },
     {
-      "id": "1kDX82_WjlyIkI1GzYl-z0Uqddhkvqg7G",
-      "name": "142-05-22.txt",
-      "url": "https://drive.google.com/file/d/1kDX82_WjlyIkI1GzYl-z0Uqddhkvqg7G/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 May, Profit: Rs. 142\n"
+      "id": "sample-154",
+      "name": "154-06-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-03",
+      "profit_paise": 15400
     },
     {
-      "id": "1fTBfj3grQnc2Ig8ftNH58c92x9BLtFuN",
-      "name": "143-05-23.txt",
-      "url": "https://drive.google.com/file/d/1fTBfj3grQnc2Ig8ftNH58c92x9BLtFuN/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 May, Profit: Rs. 143\n"
+      "id": "sample-155",
+      "name": "155-06-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-04",
+      "profit_paise": 15500
     },
     {
-      "id": "1Rp68j7lvn3ngJelH0fgsc09b62vYZqQg",
-      "name": "144-05-24.txt",
-      "url": "https://drive.google.com/file/d/1Rp68j7lvn3ngJelH0fgsc09b62vYZqQg/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 May, Profit: Rs. 144\n"
+      "id": "sample-156",
+      "name": "156-06-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-05",
+      "profit_paise": 15600
     },
     {
-      "id": "1UgwgBqhhZGDrCIVkYi6BJnX_qC-LkHdW",
-      "name": "145-05-25.txt",
-      "url": "https://drive.google.com/file/d/1UgwgBqhhZGDrCIVkYi6BJnX_qC-LkHdW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 May, Profit: Rs. 145\n"
+      "id": "sample-157",
+      "name": "157-06-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-06",
+      "profit_paise": 15700
     },
     {
-      "id": "1SF6mbaV7HczxQVnmiy2EoLiZzhyIHhsv",
-      "name": "146-05-26.txt",
-      "url": "https://drive.google.com/file/d/1SF6mbaV7HczxQVnmiy2EoLiZzhyIHhsv/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 May, Profit: Rs. 146\n"
+      "id": "sample-158",
+      "name": "158-06-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-07",
+      "profit_paise": 15800
     },
     {
-      "id": "1WvMMt1367JX3GUGSdInxzBVE9Jnn_zHq",
-      "name": "147-05-27.txt",
-      "url": "https://drive.google.com/file/d/1WvMMt1367JX3GUGSdInxzBVE9Jnn_zHq/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 May, Profit: Rs. 147\n"
+      "id": "sample-159",
+      "name": "159-06-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-08",
+      "profit_paise": 15900
     },
     {
-      "id": "13S1JwNLoxfzo7A_mkLjpoKx5ZeisV_0Z",
-      "name": "148-05-28.txt",
-      "url": "https://drive.google.com/file/d/13S1JwNLoxfzo7A_mkLjpoKx5ZeisV_0Z/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 May, Profit: Rs. 148\n"
+      "id": "sample-160",
+      "name": "160-06-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-09",
+      "profit_paise": 16000
     },
     {
-      "id": "1k5vnjb3bJg54PBPXzd1lBa-w9JDiwjso",
-      "name": "149-05-29.txt",
-      "url": "https://drive.google.com/file/d/1k5vnjb3bJg54PBPXzd1lBa-w9JDiwjso/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 May, Profit: Rs. 149\n"
+      "id": "sample-161",
+      "name": "161-06-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-10",
+      "profit_paise": 16100
     },
     {
-      "id": "1iaWzTARJNJVzV4lHY54MNa2IKstwHDAf",
-      "name": "150-05-30.txt",
-      "url": "https://drive.google.com/file/d/1iaWzTARJNJVzV4lHY54MNa2IKstwHDAf/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 May, Profit: Rs. 150\n"
+      "id": "sample-162",
+      "name": "162-06-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-11",
+      "profit_paise": 16200
     },
     {
-      "id": "1Ol5msCtIh8ciaRmlGa_RyYIiHI_2cXAI",
-      "name": "151-05-31.txt",
-      "url": "https://drive.google.com/file/d/1Ol5msCtIh8ciaRmlGa_RyYIiHI_2cXAI/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 May, Profit: Rs. 151\n"
+      "id": "sample-163",
+      "name": "163-06-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-12",
+      "profit_paise": 16300
     },
     {
-      "id": "1JQGvHpa5HKvprUyWiLSFUPp2vHohzYTN",
-      "name": "152-06-01.txt",
-      "url": "https://drive.google.com/file/d/1JQGvHpa5HKvprUyWiLSFUPp2vHohzYTN/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Jun, Profit: Rs. 152\n"
+      "id": "sample-164",
+      "name": "164-06-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-13",
+      "profit_paise": 16400
     },
     {
-      "id": "1z19XdEoHPgT3_-gOMwW4xSqghBQk4LWl",
-      "name": "153-06-02.txt",
-      "url": "https://drive.google.com/file/d/1z19XdEoHPgT3_-gOMwW4xSqghBQk4LWl/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Jun, Profit: Rs. 153\n"
+      "id": "sample-165",
+      "name": "165-06-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-14",
+      "profit_paise": 16500
     },
     {
-      "id": "10D6yI6qWXvDWU81klWclhRow0AgL0o-1",
-      "name": "154-06-03.txt",
-      "url": "https://drive.google.com/file/d/10D6yI6qWXvDWU81klWclhRow0AgL0o-1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Jun, Profit: Rs. 154\n"
+      "id": "sample-166",
+      "name": "166-06-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-15",
+      "profit_paise": 16600
     },
     {
-      "id": "1Vrav4Ig94YrmbynbxhJWebF4RX-SyDKe",
-      "name": "155-06-04.txt",
-      "url": "https://drive.google.com/file/d/1Vrav4Ig94YrmbynbxhJWebF4RX-SyDKe/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Jun, Profit: Rs. 155\n"
+      "id": "sample-167",
+      "name": "167-06-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-16",
+      "profit_paise": 16700
     },
     {
-      "id": "1g7L1ZtVIwtRtGXwnTDUBk2Vf8s-RwCKz",
-      "name": "156-06-05.txt",
-      "url": "https://drive.google.com/file/d/1g7L1ZtVIwtRtGXwnTDUBk2Vf8s-RwCKz/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Jun, Profit: Rs. 156\n"
+      "id": "sample-168",
+      "name": "168-06-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-17",
+      "profit_paise": 16800
     },
     {
-      "id": "1XSywrLU1wbNNNIDCKuHWD-F9NMsAlnL0",
-      "name": "157-06-06.txt",
-      "url": "https://drive.google.com/file/d/1XSywrLU1wbNNNIDCKuHWD-F9NMsAlnL0/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Jun, Profit: Rs. 157\n"
+      "id": "sample-169",
+      "name": "169-06-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-18",
+      "profit_paise": 16900
     },
     {
-      "id": "1gdqzFlHJWz-Wbew5kFtMmMx40lY8RGyY",
-      "name": "158-06-07.txt",
-      "url": "https://drive.google.com/file/d/1gdqzFlHJWz-Wbew5kFtMmMx40lY8RGyY/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Jun, Profit: Rs. 158\n"
+      "id": "sample-170",
+      "name": "170-06-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-19",
+      "profit_paise": 17000
     },
     {
-      "id": "1JmCt6wMiTZV_5IK2DUFBCfyIYjzdZ25I",
-      "name": "159-06-08.txt",
-      "url": "https://drive.google.com/file/d/1JmCt6wMiTZV_5IK2DUFBCfyIYjzdZ25I/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Jun, Profit: Rs. 159\n"
+      "id": "sample-171",
+      "name": "171-06-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-20",
+      "profit_paise": 17100
     },
     {
-      "id": "1vFrXnUporIQD0FbVDMTPaUgsHUWrlcXV",
-      "name": "160-06-09.txt",
-      "url": "https://drive.google.com/file/d/1vFrXnUporIQD0FbVDMTPaUgsHUWrlcXV/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Jun, Profit: Rs. 160\n"
+      "id": "sample-172",
+      "name": "172-06-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-21",
+      "profit_paise": 17200
     },
     {
-      "id": "1crqvOzpZ5wWv_NqnZ4DIwBlLdcoHIKf-",
-      "name": "161-06-10.txt",
-      "url": "https://drive.google.com/file/d/1crqvOzpZ5wWv_NqnZ4DIwBlLdcoHIKf-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Jun, Profit: Rs. 161\n"
+      "id": "sample-173",
+      "name": "173-06-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-22",
+      "profit_paise": 17300
     },
     {
-      "id": "1sfYCM13ZELCrSdJ0YhUw6MUexsW61Sk4",
-      "name": "162-06-11.txt",
-      "url": "https://drive.google.com/file/d/1sfYCM13ZELCrSdJ0YhUw6MUexsW61Sk4/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Jun, Profit: Rs. 162\n"
+      "id": "sample-174",
+      "name": "174-06-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-23",
+      "profit_paise": 17400
     },
     {
-      "id": "1ZlDh2vtmN1Iq3WeiTx4yMfcaf8C49rL_",
-      "name": "163-06-12.txt",
-      "url": "https://drive.google.com/file/d/1ZlDh2vtmN1Iq3WeiTx4yMfcaf8C49rL_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Jun, Profit: Rs. 163\n"
+      "id": "sample-175",
+      "name": "175-06-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-24",
+      "profit_paise": 17500
     },
     {
-      "id": "1oSOXfIynkNOtqzRWWn9Fa_R3oZ3iQ_-6",
-      "name": "164-06-13.txt",
-      "url": "https://drive.google.com/file/d/1oSOXfIynkNOtqzRWWn9Fa_R3oZ3iQ_-6/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Jun, Profit: Rs. 164\n"
+      "id": "sample-176",
+      "name": "176-06-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-25",
+      "profit_paise": 17600
     },
     {
-      "id": "1WmgIhJQI5QGKWcyJDUgjR_8otFTzf7Yy",
-      "name": "165-06-14.txt",
-      "url": "https://drive.google.com/file/d/1WmgIhJQI5QGKWcyJDUgjR_8otFTzf7Yy/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Jun, Profit: Rs. 165\n"
+      "id": "sample-177",
+      "name": "177-06-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-26",
+      "profit_paise": 17700
     },
     {
-      "id": "1wGso8cy1cfoa-uumf3PXSYzKAh76WNTW",
-      "name": "166-06-15.txt",
-      "url": "https://drive.google.com/file/d/1wGso8cy1cfoa-uumf3PXSYzKAh76WNTW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Jun, Profit: Rs. 166\n"
+      "id": "sample-178",
+      "name": "178-06-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-27",
+      "profit_paise": 17800
     },
     {
-      "id": "1W2qU1ZN2Xj9VmMAyR_R3sUg8Y_klyfdP",
-      "name": "167-06-16.txt",
-      "url": "https://drive.google.com/file/d/1W2qU1ZN2Xj9VmMAyR_R3sUg8Y_klyfdP/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Jun, Profit: Rs. 167\n"
+      "id": "sample-179",
+      "name": "179-06-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-28",
+      "profit_paise": 17900
     },
     {
-      "id": "1YMGXq9DgRnQqeAQ_FWss8pg6YTFPLq5T",
-      "name": "168-06-17.txt",
-      "url": "https://drive.google.com/file/d/1YMGXq9DgRnQqeAQ_FWss8pg6YTFPLq5T/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Jun, Profit: Rs. 168\n"
+      "id": "sample-180",
+      "name": "180-06-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-29",
+      "profit_paise": 18000
     },
     {
-      "id": "1J0JUIV2ZHuPVyZWujcYRsYaliFkzuP_v",
-      "name": "169-06-18.txt",
-      "url": "https://drive.google.com/file/d/1J0JUIV2ZHuPVyZWujcYRsYaliFkzuP_v/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Jun, Profit: Rs. 169\n"
+      "id": "sample-181",
+      "name": "181-06-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-06-30",
+      "profit_paise": 18100
     },
     {
-      "id": "1uMLQaz3iisVQWIkLaxnjm6183_pDnZdy",
-      "name": "170-06-19.txt",
-      "url": "https://drive.google.com/file/d/1uMLQaz3iisVQWIkLaxnjm6183_pDnZdy/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Jun, Profit: Rs. 170\n"
+      "id": "sample-182",
+      "name": "182-07-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-01",
+      "profit_paise": 18200
     },
     {
-      "id": "1ei5GE7K_lg81tqim4UMbOvX-h4m-0kPm",
-      "name": "171-06-20.txt",
-      "url": "https://drive.google.com/file/d/1ei5GE7K_lg81tqim4UMbOvX-h4m-0kPm/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Jun, Profit: Rs. 171\n"
+      "id": "sample-183",
+      "name": "183-07-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-02",
+      "profit_paise": 18300
     },
     {
-      "id": "1X6D_k23sQxPjzLObB4gK_8y0F8p2ivXe",
-      "name": "172-06-21.txt",
-      "url": "https://drive.google.com/file/d/1X6D_k23sQxPjzLObB4gK_8y0F8p2ivXe/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Jun, Profit: Rs. 172\n"
+      "id": "sample-184",
+      "name": "184-07-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-03",
+      "profit_paise": 18400
     },
     {
-      "id": "1TQWFFeHxAme3RheyAFwHcKOzu1o_HYpi",
-      "name": "173-06-22.txt",
-      "url": "https://drive.google.com/file/d/1TQWFFeHxAme3RheyAFwHcKOzu1o_HYpi/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Jun, Profit: Rs. 173\n"
+      "id": "sample-185",
+      "name": "185-07-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-04",
+      "profit_paise": 18500
     },
     {
-      "id": "17fp9NY-3fEic6tIpGcDrO7S4KKTx2Myb",
-      "name": "174-06-23.txt",
-      "url": "https://drive.google.com/file/d/17fp9NY-3fEic6tIpGcDrO7S4KKTx2Myb/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Jun, Profit: Rs. 174\n"
+      "id": "sample-186",
+      "name": "186-07-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-05",
+      "profit_paise": 18600
     },
     {
-      "id": "1HJgmW4i5Bf8Mfb7dlhmqQYvEpBusGiQQ",
-      "name": "175-06-24.txt",
-      "url": "https://drive.google.com/file/d/1HJgmW4i5Bf8Mfb7dlhmqQYvEpBusGiQQ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Jun, Profit: Rs. 175\n"
+      "id": "sample-187",
+      "name": "187-07-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-06",
+      "profit_paise": 18700
     },
     {
-      "id": "1pWbLS95GFgxsqdFRgVBQ4b8Ifg6eECV8",
-      "name": "176-06-25.txt",
-      "url": "https://drive.google.com/file/d/1pWbLS95GFgxsqdFRgVBQ4b8Ifg6eECV8/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Jun, Profit: Rs. 176\n"
+      "id": "sample-188",
+      "name": "188-07-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-07",
+      "profit_paise": 18800
     },
     {
-      "id": "1HrA_wmTMBD6OPSuLpczOrtb-eF5J1zGN",
-      "name": "177-06-26.txt",
-      "url": "https://drive.google.com/file/d/1HrA_wmTMBD6OPSuLpczOrtb-eF5J1zGN/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Jun, Profit: Rs. 177\n"
+      "id": "sample-189",
+      "name": "189-07-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-08",
+      "profit_paise": 18900
     },
     {
-      "id": "1dEwvvSjcx29SoZJAgBU71JquWm-4Zw-N",
-      "name": "178-06-27.txt",
-      "url": "https://drive.google.com/file/d/1dEwvvSjcx29SoZJAgBU71JquWm-4Zw-N/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Jun, Profit: Rs. 178\n"
+      "id": "sample-190",
+      "name": "190-07-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-09",
+      "profit_paise": 19000
     },
     {
-      "id": "1H1V6b9jMAjN_DPr7vtCBPmG_Wnwl6Zvb",
-      "name": "179-06-28.txt",
-      "url": "https://drive.google.com/file/d/1H1V6b9jMAjN_DPr7vtCBPmG_Wnwl6Zvb/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Jun, Profit: Rs. 179\n"
+      "id": "sample-191",
+      "name": "191-07-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-10",
+      "profit_paise": 19100
     },
     {
-      "id": "1m83giqp2qpRRHj0dNkLB97sLWi5EVwJV",
-      "name": "180-06-29.txt",
-      "url": "https://drive.google.com/file/d/1m83giqp2qpRRHj0dNkLB97sLWi5EVwJV/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Jun, Profit: Rs. 180\n"
+      "id": "sample-192",
+      "name": "192-07-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-11",
+      "profit_paise": 19200
     },
     {
-      "id": "1zHq5PRtaapAQWWjien1qAkPbYhCCMkis",
-      "name": "181-06-30.txt",
-      "url": "https://drive.google.com/file/d/1zHq5PRtaapAQWWjien1qAkPbYhCCMkis/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Jun, Profit: Rs. 181\n"
+      "id": "sample-193",
+      "name": "193-07-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-12",
+      "profit_paise": 19300
     },
     {
-      "id": "1BSfFgTh_S5rMoqJXzusgKbsqkPCEStz3",
-      "name": "182-07-01.txt",
-      "url": "https://drive.google.com/file/d/1BSfFgTh_S5rMoqJXzusgKbsqkPCEStz3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Jul, Profit: Rs. 182\n"
+      "id": "sample-194",
+      "name": "194-07-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-13",
+      "profit_paise": 19400
     },
     {
-      "id": "1Cc2WUc2FqR0Qw8GcXgxk3QEYXpsaRUKX",
-      "name": "183-07-02.txt",
-      "url": "https://drive.google.com/file/d/1Cc2WUc2FqR0Qw8GcXgxk3QEYXpsaRUKX/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Jul, Profit: Rs. 183\n"
+      "id": "sample-195",
+      "name": "195-07-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-14",
+      "profit_paise": 19500
     },
     {
-      "id": "11ZoudM4IWBeS2aN6qX6-Z2TAuxNv667_",
-      "name": "184-07-03.txt",
-      "url": "https://drive.google.com/file/d/11ZoudM4IWBeS2aN6qX6-Z2TAuxNv667_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Jul, Profit: Rs. 184\n"
+      "id": "sample-196",
+      "name": "196-07-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-15",
+      "profit_paise": 19600
     },
     {
-      "id": "1Hb5rbqoXqquycSXpBkNvWbJav0GKQgk5",
-      "name": "185-07-04.txt",
-      "url": "https://drive.google.com/file/d/1Hb5rbqoXqquycSXpBkNvWbJav0GKQgk5/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Jul, Profit: Rs. 185\n"
+      "id": "sample-197",
+      "name": "197-07-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-16",
+      "profit_paise": 19700
     },
     {
-      "id": "1m9DA1jF0l4z0r0oCFDKSKTXvFP-bR_Oj",
-      "name": "186-07-05.txt",
-      "url": "https://drive.google.com/file/d/1m9DA1jF0l4z0r0oCFDKSKTXvFP-bR_Oj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Jul, Profit: Rs. 186\n"
+      "id": "sample-198",
+      "name": "198-07-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-17",
+      "profit_paise": 19800
     },
     {
-      "id": "1qTnppR60_8-qU1xL5BZi29grIGJrSNJy",
-      "name": "187-07-06.txt",
-      "url": "https://drive.google.com/file/d/1qTnppR60_8-qU1xL5BZi29grIGJrSNJy/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Jul, Profit: Rs. 187\n"
+      "id": "sample-199",
+      "name": "199-07-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-18",
+      "profit_paise": 19900
     },
     {
-      "id": "1pd09CIwcYCFYrPm48to3VkqIu8vP8dEA",
-      "name": "188-07-07.txt",
-      "url": "https://drive.google.com/file/d/1pd09CIwcYCFYrPm48to3VkqIu8vP8dEA/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Jul, Profit: Rs. 188\n"
+      "id": "sample-200",
+      "name": "200-07-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-19",
+      "profit_paise": 20000
     },
     {
-      "id": "17qlKaeyeBJhQtvVSd9XD8sOP45vnloer",
-      "name": "189-07-08.txt",
-      "url": "https://drive.google.com/file/d/17qlKaeyeBJhQtvVSd9XD8sOP45vnloer/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Jul, Profit: Rs. 189\n"
+      "id": "sample-201",
+      "name": "201-07-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-20",
+      "profit_paise": 20100
     },
     {
-      "id": "1XTZrYrgwCb0pNmNUp402bL-Bh7QGj_ha",
-      "name": "190-07-09.txt",
-      "url": "https://drive.google.com/file/d/1XTZrYrgwCb0pNmNUp402bL-Bh7QGj_ha/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Jul, Profit: Rs. 190\n"
+      "id": "sample-202",
+      "name": "202-07-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-21",
+      "profit_paise": 20200
     },
     {
-      "id": "1IibMavU19eY-e6fLAlKsWnr4Un1KtS0V",
-      "name": "191-07-10.txt",
-      "url": "https://drive.google.com/file/d/1IibMavU19eY-e6fLAlKsWnr4Un1KtS0V/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Jul, Profit: Rs. 191\n"
+      "id": "sample-203",
+      "name": "203-07-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-22",
+      "profit_paise": 20300
     },
     {
-      "id": "1UJv9yoOc-mCF--ESd_vcG0hy_7Mllwaj",
-      "name": "192-07-11.txt",
-      "url": "https://drive.google.com/file/d/1UJv9yoOc-mCF--ESd_vcG0hy_7Mllwaj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Jul, Profit: Rs. 192\n"
+      "id": "sample-204",
+      "name": "204-07-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-23",
+      "profit_paise": 20400
     },
     {
-      "id": "1A3E0jlP76fMxathdrda0Wzuj4d_lKXPg",
-      "name": "193-07-12.txt",
-      "url": "https://drive.google.com/file/d/1A3E0jlP76fMxathdrda0Wzuj4d_lKXPg/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Jul, Profit: Rs. 193\n"
+      "id": "sample-205",
+      "name": "205-07-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-24",
+      "profit_paise": 20500
     },
     {
-      "id": "15h-OgCxeU7ckfb-yrScIPO-_DklfXzTw",
-      "name": "194-07-13.txt",
-      "url": "https://drive.google.com/file/d/15h-OgCxeU7ckfb-yrScIPO-_DklfXzTw/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Jul, Profit: Rs. 194\n"
+      "id": "sample-206",
+      "name": "206-07-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-25",
+      "profit_paise": 20600
     },
     {
-      "id": "1OSKM4fq7Dc8u1iVBMQECNCpa3KBKW8rs",
-      "name": "195-07-14.txt",
-      "url": "https://drive.google.com/file/d/1OSKM4fq7Dc8u1iVBMQECNCpa3KBKW8rs/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Jul, Profit: Rs. 195\n"
+      "id": "sample-207",
+      "name": "207-07-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-26",
+      "profit_paise": 20700
     },
     {
-      "id": "1c_sT2RYX1UuDvXb_h-XnMCm9QBJVncR6",
-      "name": "196-07-15.txt",
-      "url": "https://drive.google.com/file/d/1c_sT2RYX1UuDvXb_h-XnMCm9QBJVncR6/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Jul, Profit: Rs. 196\n"
+      "id": "sample-208",
+      "name": "208-07-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-27",
+      "profit_paise": 20800
     },
     {
-      "id": "15YYnKuJjqy_PlC4LLb03CU5KYNX4iSNl",
-      "name": "197-07-16.txt",
-      "url": "https://drive.google.com/file/d/15YYnKuJjqy_PlC4LLb03CU5KYNX4iSNl/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Jul, Profit: Rs. 197\n"
+      "id": "sample-209",
+      "name": "209-07-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-28",
+      "profit_paise": 20900
     },
     {
-      "id": "1fHJcohZLLrkSJ57o_t_2R2RfXRvRZajm",
-      "name": "198-07-17.txt",
-      "url": "https://drive.google.com/file/d/1fHJcohZLLrkSJ57o_t_2R2RfXRvRZajm/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Jul, Profit: Rs. 198\n"
+      "id": "sample-210",
+      "name": "210-07-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-29",
+      "profit_paise": 21000
     },
     {
-      "id": "1brMOBdDk2j4v8i-_ACjl6fWYPyShSoL-",
-      "name": "199-07-18.txt",
-      "url": "https://drive.google.com/file/d/1brMOBdDk2j4v8i-_ACjl6fWYPyShSoL-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Jul, Profit: Rs. 199\n"
+      "id": "sample-211",
+      "name": "211-07-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-30",
+      "profit_paise": 21100
     },
     {
-      "id": "1-l6KdgXJGVh-_fh4jSFRRRdLE24ee1ud",
-      "name": "200-07-19.txt",
-      "url": "https://drive.google.com/file/d/1-l6KdgXJGVh-_fh4jSFRRRdLE24ee1ud/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Jul, Profit: Rs. 200\n"
+      "id": "sample-212",
+      "name": "212-07-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-07-31",
+      "profit_paise": 21200
     },
     {
-      "id": "19YGDt_qpZ2UL3mpKmfRd544NOyHaYto-",
-      "name": "201-07-20.txt",
-      "url": "https://drive.google.com/file/d/19YGDt_qpZ2UL3mpKmfRd544NOyHaYto-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Jul, Profit: Rs. 201\n"
+      "id": "sample-213",
+      "name": "213-08-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-01",
+      "profit_paise": 21300
     },
     {
-      "id": "1CjOlkzvV-69uVAkXHf9opHcZHLb-qpkT",
-      "name": "202-07-21.txt",
-      "url": "https://drive.google.com/file/d/1CjOlkzvV-69uVAkXHf9opHcZHLb-qpkT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Jul, Profit: Rs. 202\n"
+      "id": "sample-214",
+      "name": "214-08-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-02",
+      "profit_paise": 21400
     },
     {
-      "id": "1l05rPObgac_q5QDSMNaXXnxqgEcRf8YG",
-      "name": "203-07-22.txt",
-      "url": "https://drive.google.com/file/d/1l05rPObgac_q5QDSMNaXXnxqgEcRf8YG/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Jul, Profit: Rs. 203\n"
+      "id": "sample-215",
+      "name": "215-08-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-03",
+      "profit_paise": 21500
     },
     {
-      "id": "1n-yn17ORPl5P8OGnYCm3sfiiwu99ejM7",
-      "name": "204-07-23.txt",
-      "url": "https://drive.google.com/file/d/1n-yn17ORPl5P8OGnYCm3sfiiwu99ejM7/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Jul, Profit: Rs. 204\n"
+      "id": "sample-216",
+      "name": "216-08-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-04",
+      "profit_paise": 21600
     },
     {
-      "id": "169q3wDZWFnKwKr7CwZEludCDO1P4IEQ_",
-      "name": "205-07-24.txt",
-      "url": "https://drive.google.com/file/d/169q3wDZWFnKwKr7CwZEludCDO1P4IEQ_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Jul, Profit: Rs. 205\n"
+      "id": "sample-217",
+      "name": "217-08-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-05",
+      "profit_paise": 21700
     },
     {
-      "id": "1d-0f0ZApxGU_aMD2tmfEIWDLg8XZcsmh",
-      "name": "206-07-25.txt",
-      "url": "https://drive.google.com/file/d/1d-0f0ZApxGU_aMD2tmfEIWDLg8XZcsmh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Jul, Profit: Rs. 206\n"
+      "id": "sample-218",
+      "name": "218-08-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-06",
+      "profit_paise": 21800
     },
     {
-      "id": "1SVGSjgpwCqZ2h6DCP6LCXgzGKzVZQuDk",
-      "name": "207-07-26.txt",
-      "url": "https://drive.google.com/file/d/1SVGSjgpwCqZ2h6DCP6LCXgzGKzVZQuDk/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Jul, Profit: Rs. 207\n"
+      "id": "sample-219",
+      "name": "219-08-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-07",
+      "profit_paise": 21900
     },
     {
-      "id": "1a7mfmKnA4cDo13b5Bbu4Hh5R02zocjNV",
-      "name": "208-07-27.txt",
-      "url": "https://drive.google.com/file/d/1a7mfmKnA4cDo13b5Bbu4Hh5R02zocjNV/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Jul, Profit: Rs. 208\n"
+      "id": "sample-220",
+      "name": "220-08-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-08",
+      "profit_paise": 22000
     },
     {
-      "id": "1yo9dxJJOKFnW8iCBv8vBUaUjC6GKZUTj",
-      "name": "209-07-28.txt",
-      "url": "https://drive.google.com/file/d/1yo9dxJJOKFnW8iCBv8vBUaUjC6GKZUTj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Jul, Profit: Rs. 209\n"
+      "id": "sample-221",
+      "name": "221-08-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-09",
+      "profit_paise": 22100
     },
     {
-      "id": "1G4WMk04oF9mNXwA3PnnJITfK48hC9lno",
-      "name": "210-07-29.txt",
-      "url": "https://drive.google.com/file/d/1G4WMk04oF9mNXwA3PnnJITfK48hC9lno/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Jul, Profit: Rs. 210\n"
+      "id": "sample-222",
+      "name": "222-08-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-10",
+      "profit_paise": 22200
     },
     {
-      "id": "1rpxr9EIzLn_gg8LbZdUC-MQOJ4rjQZO2",
-      "name": "211-07-30.txt",
-      "url": "https://drive.google.com/file/d/1rpxr9EIzLn_gg8LbZdUC-MQOJ4rjQZO2/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Jul, Profit: Rs. 211\n"
+      "id": "sample-223",
+      "name": "223-08-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-11",
+      "profit_paise": 22300
     },
     {
-      "id": "1pTHxBO-ioW7BEabFur7_M-vkrLwEp2j-",
-      "name": "212-07-31.txt",
-      "url": "https://drive.google.com/file/d/1pTHxBO-ioW7BEabFur7_M-vkrLwEp2j-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 Jul, Profit: Rs. 212\n"
+      "id": "sample-224",
+      "name": "224-08-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-12",
+      "profit_paise": 22400
     },
     {
-      "id": "1Gt0WQ4OpkGYXe7sxrD9acbKL1eWwYOTc",
-      "name": "213-08-01.txt",
-      "url": "https://drive.google.com/file/d/1Gt0WQ4OpkGYXe7sxrD9acbKL1eWwYOTc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Aug, Profit: Rs. 213\n"
+      "id": "sample-225",
+      "name": "225-08-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-13",
+      "profit_paise": 22500
     },
     {
-      "id": "1eq3CE2Kq-Kd5NxSU7vbhFdecJUP6pff3",
-      "name": "214-08-02.txt",
-      "url": "https://drive.google.com/file/d/1eq3CE2Kq-Kd5NxSU7vbhFdecJUP6pff3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Aug, Profit: Rs. 214\n"
+      "id": "sample-226",
+      "name": "226-08-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-14",
+      "profit_paise": 22600
     },
     {
-      "id": "1QxK1rdY6TM2wZcMcAR44AgMc9a8-UGdW",
-      "name": "215-08-03.txt",
-      "url": "https://drive.google.com/file/d/1QxK1rdY6TM2wZcMcAR44AgMc9a8-UGdW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Aug, Profit: Rs. 215\n"
+      "id": "sample-227",
+      "name": "227-08-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-15",
+      "profit_paise": 22700
     },
     {
-      "id": "1GI8W1EzNzPJA_Jh5UiXdK9ZC3rs23AJi",
-      "name": "216-08-04.txt",
-      "url": "https://drive.google.com/file/d/1GI8W1EzNzPJA_Jh5UiXdK9ZC3rs23AJi/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Aug, Profit: Rs. 216\n"
+      "id": "sample-228",
+      "name": "228-08-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-16",
+      "profit_paise": 22800
     },
     {
-      "id": "1oyeAMghiw3uv5yiHlM-CcVkntnJl4Y66",
-      "name": "217-08-05.txt",
-      "url": "https://drive.google.com/file/d/1oyeAMghiw3uv5yiHlM-CcVkntnJl4Y66/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Aug, Profit: Rs. 217\n"
+      "id": "sample-229",
+      "name": "229-08-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-17",
+      "profit_paise": 22900
     },
     {
-      "id": "1mxet9vfJ2GDdWET936IW6aLf5v_gQG8T",
-      "name": "218-08-06.txt",
-      "url": "https://drive.google.com/file/d/1mxet9vfJ2GDdWET936IW6aLf5v_gQG8T/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Aug, Profit: Rs. 218\n"
+      "id": "sample-230",
+      "name": "230-08-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-18",
+      "profit_paise": 23000
     },
     {
-      "id": "1e_KXXGEDLP2VJM7scgdOEqyoZvTwicV_",
-      "name": "219-08-07.txt",
-      "url": "https://drive.google.com/file/d/1e_KXXGEDLP2VJM7scgdOEqyoZvTwicV_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Aug, Profit: Rs. 219\n"
+      "id": "sample-231",
+      "name": "231-08-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-19",
+      "profit_paise": 23100
     },
     {
-      "id": "1B1rEbUEhGNDk5EjkymXsCn5GZgxhOS01",
-      "name": "220-08-08.txt",
-      "url": "https://drive.google.com/file/d/1B1rEbUEhGNDk5EjkymXsCn5GZgxhOS01/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Aug, Profit: Rs. 220\n"
+      "id": "sample-232",
+      "name": "232-08-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-20",
+      "profit_paise": 23200
     },
     {
-      "id": "1P07v_ybXWL41VFgdzXlP8rR3lGn7-4HQ",
-      "name": "221-08-09.txt",
-      "url": "https://drive.google.com/file/d/1P07v_ybXWL41VFgdzXlP8rR3lGn7-4HQ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Aug, Profit: Rs. 221\n"
+      "id": "sample-233",
+      "name": "233-08-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-21",
+      "profit_paise": 23300
     },
     {
-      "id": "1RBqIiDBMaAnwmE2bMqnuTbKn8E5IyZ8B",
-      "name": "222-08-10.txt",
-      "url": "https://drive.google.com/file/d/1RBqIiDBMaAnwmE2bMqnuTbKn8E5IyZ8B/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Aug, Profit: Rs. 222\n"
+      "id": "sample-234",
+      "name": "234-08-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-22",
+      "profit_paise": 23400
     },
     {
-      "id": "1xiKe8s2Q0jhEyLaXhNHy4j4vDagjbgnC",
-      "name": "223-08-11.txt",
-      "url": "https://drive.google.com/file/d/1xiKe8s2Q0jhEyLaXhNHy4j4vDagjbgnC/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Aug, Profit: Rs. 223\n"
+      "id": "sample-235",
+      "name": "235-08-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-23",
+      "profit_paise": 23500
     },
     {
-      "id": "10k4xmlV4dNICttJ4Nnhgx-vfouClUO-x",
-      "name": "224-08-12.txt",
-      "url": "https://drive.google.com/file/d/10k4xmlV4dNICttJ4Nnhgx-vfouClUO-x/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Aug, Profit: Rs. 224\n"
+      "id": "sample-236",
+      "name": "236-08-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-24",
+      "profit_paise": 23600
     },
     {
-      "id": "1gyl7IlnuGwgpOupY6L6vG1uHg0adR1KP",
-      "name": "225-08-13.txt",
-      "url": "https://drive.google.com/file/d/1gyl7IlnuGwgpOupY6L6vG1uHg0adR1KP/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Aug, Profit: Rs. 225\n"
+      "id": "sample-237",
+      "name": "237-08-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-25",
+      "profit_paise": 23700
     },
     {
-      "id": "1ESdUhtRb6cyAZhDPwudJHOk1D8OMzLks",
-      "name": "226-08-14.txt",
-      "url": "https://drive.google.com/file/d/1ESdUhtRb6cyAZhDPwudJHOk1D8OMzLks/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Aug, Profit: Rs. 226\n"
+      "id": "sample-238",
+      "name": "238-08-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-26",
+      "profit_paise": 23800
     },
     {
-      "id": "1KrMuNs4BRbQvx-Ea_Nh5Br9tNPT_iW6A",
-      "name": "227-08-15.txt",
-      "url": "https://drive.google.com/file/d/1KrMuNs4BRbQvx-Ea_Nh5Br9tNPT_iW6A/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Aug, Profit: Rs. 227\n"
+      "id": "sample-239",
+      "name": "239-08-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-27",
+      "profit_paise": 23900
     },
     {
-      "id": "1qMLEvhZph8RBEOXbqQ4QIxLggwoTr9PB",
-      "name": "228-08-16.txt",
-      "url": "https://drive.google.com/file/d/1qMLEvhZph8RBEOXbqQ4QIxLggwoTr9PB/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Aug, Profit: Rs. 228\n"
+      "id": "sample-240",
+      "name": "240-08-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-28",
+      "profit_paise": 24000
     },
     {
-      "id": "10VLExUiAAAw3kG0KV1WuPg7OA48_JkxE",
-      "name": "229-08-17.txt",
-      "url": "https://drive.google.com/file/d/10VLExUiAAAw3kG0KV1WuPg7OA48_JkxE/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Aug, Profit: Rs. 229\n"
+      "id": "sample-241",
+      "name": "241-08-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-29",
+      "profit_paise": 24100
     },
     {
-      "id": "17Hc3_gl7f3wCf92J-1ktEm2JBJdw9cHh",
-      "name": "230-08-18.txt",
-      "url": "https://drive.google.com/file/d/17Hc3_gl7f3wCf92J-1ktEm2JBJdw9cHh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Aug, Profit: Rs. 230\n"
+      "id": "sample-242",
+      "name": "242-08-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-30",
+      "profit_paise": 24200
     },
     {
-      "id": "1KR9ITz7t-baQ5DIDYcAx6qQeh42NwOtG",
-      "name": "231-08-19.txt",
-      "url": "https://drive.google.com/file/d/1KR9ITz7t-baQ5DIDYcAx6qQeh42NwOtG/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Aug, Profit: Rs. 231\n"
+      "id": "sample-243",
+      "name": "243-08-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-08-31",
+      "profit_paise": 24300
     },
     {
-      "id": "1i9dgmIRkZToROyHw5f8UJqx2ZUKTrPK7",
-      "name": "232-08-20.txt",
-      "url": "https://drive.google.com/file/d/1i9dgmIRkZToROyHw5f8UJqx2ZUKTrPK7/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Aug, Profit: Rs. 232\n"
+      "id": "sample-244",
+      "name": "244-09-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-01",
+      "profit_paise": 24400
     },
     {
-      "id": "1s_w9SLnDE4lLuL0R4nnLi_1nfKr3I9ht",
-      "name": "233-08-21.txt",
-      "url": "https://drive.google.com/file/d/1s_w9SLnDE4lLuL0R4nnLi_1nfKr3I9ht/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Aug, Profit: Rs. 233\n"
+      "id": "sample-245",
+      "name": "245-09-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-02",
+      "profit_paise": 24500
     },
     {
-      "id": "1K-t5u8q3ArI51syb32swTay6baeRgmcL",
-      "name": "234-08-22.txt",
-      "url": "https://drive.google.com/file/d/1K-t5u8q3ArI51syb32swTay6baeRgmcL/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Aug, Profit: Rs. 234\n"
+      "id": "sample-246",
+      "name": "246-09-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-03",
+      "profit_paise": 24600
     },
     {
-      "id": "1gCy88hY_OMrpzbWBJO7VypFKp1tn4qaM",
-      "name": "235-08-23.txt",
-      "url": "https://drive.google.com/file/d/1gCy88hY_OMrpzbWBJO7VypFKp1tn4qaM/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Aug, Profit: Rs. 235\n"
+      "id": "sample-247",
+      "name": "247-09-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-04",
+      "profit_paise": 24700
     },
     {
-      "id": "1KnKo1x2mvLs1Dg8Rz1W96T_rPAOoOEhg",
-      "name": "236-08-24.txt",
-      "url": "https://drive.google.com/file/d/1KnKo1x2mvLs1Dg8Rz1W96T_rPAOoOEhg/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Aug, Profit: Rs. 236\n"
+      "id": "sample-248",
+      "name": "248-09-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-05",
+      "profit_paise": 24800
     },
     {
-      "id": "1wsC37m1SVE_iDA1i28ddas2GsCjzryMF",
-      "name": "237-08-25.txt",
-      "url": "https://drive.google.com/file/d/1wsC37m1SVE_iDA1i28ddas2GsCjzryMF/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Aug, Profit: Rs. 237\n"
+      "id": "sample-249",
+      "name": "249-09-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-06",
+      "profit_paise": 24900
     },
     {
-      "id": "1iJpv7WUZKGOrNhFortMTZDW011c_Unod",
-      "name": "238-08-26.txt",
-      "url": "https://drive.google.com/file/d/1iJpv7WUZKGOrNhFortMTZDW011c_Unod/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Aug, Profit: Rs. 238\n"
+      "id": "sample-250",
+      "name": "250-09-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-07",
+      "profit_paise": 25000
     },
     {
-      "id": "1ZA0ln1yPGfi3VVNgTkoCJKUtO9Wy5OO3",
-      "name": "239-08-27.txt",
-      "url": "https://drive.google.com/file/d/1ZA0ln1yPGfi3VVNgTkoCJKUtO9Wy5OO3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Aug, Profit: Rs. 239\n"
+      "id": "sample-251",
+      "name": "251-09-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-08",
+      "profit_paise": 25100
     },
     {
-      "id": "1Vw-nxU7PzEKj4_3nQ96CaPg9G83UshH3",
-      "name": "240-08-28.txt",
-      "url": "https://drive.google.com/file/d/1Vw-nxU7PzEKj4_3nQ96CaPg9G83UshH3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Aug, Profit: Rs. 240\n"
+      "id": "sample-252",
+      "name": "252-09-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-09",
+      "profit_paise": 25200
     },
     {
-      "id": "1Oxmm21VUPP65eQ3EUtRcxz5dDrZkghaf",
-      "name": "241-08-29.txt",
-      "url": "https://drive.google.com/file/d/1Oxmm21VUPP65eQ3EUtRcxz5dDrZkghaf/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Aug, Profit: Rs. 241\n"
+      "id": "sample-253",
+      "name": "253-09-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-10",
+      "profit_paise": 25300
     },
     {
-      "id": "1I6VXPpvRPnQnk5lkrxZnmUY1RNiwlJah",
-      "name": "242-08-30.txt",
-      "url": "https://drive.google.com/file/d/1I6VXPpvRPnQnk5lkrxZnmUY1RNiwlJah/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Aug, Profit: Rs. 242\n"
+      "id": "sample-254",
+      "name": "254-09-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-11",
+      "profit_paise": 25400
     },
     {
-      "id": "1vKvResJt7YHU5hHPDSy_Nts8K4ff7bnF",
-      "name": "243-08-31.txt",
-      "url": "https://drive.google.com/file/d/1vKvResJt7YHU5hHPDSy_Nts8K4ff7bnF/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 Aug, Profit: Rs. 243\n"
+      "id": "sample-255",
+      "name": "255-09-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-12",
+      "profit_paise": 25500
     },
     {
-      "id": "1yDkmGpwWGQ6zZJS7OYkMSDPv2YdVPf9c",
-      "name": "244-09-01.txt",
-      "url": "https://drive.google.com/file/d/1yDkmGpwWGQ6zZJS7OYkMSDPv2YdVPf9c/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Sep, Profit: Rs. 244\n"
+      "id": "sample-256",
+      "name": "256-09-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-13",
+      "profit_paise": 25600
     },
     {
-      "id": "1hRbuvoEIB08rPH0ySfMCk_5zfWZXWqQd",
-      "name": "245-09-02.txt",
-      "url": "https://drive.google.com/file/d/1hRbuvoEIB08rPH0ySfMCk_5zfWZXWqQd/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Sep, Profit: Rs. 245\n"
+      "id": "sample-257",
+      "name": "257-09-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-14",
+      "profit_paise": 25700
     },
     {
-      "id": "1a9iBcgSVeTM0GlcqIby4OA89zh3Mn9lH",
-      "name": "246-09-03.txt",
-      "url": "https://drive.google.com/file/d/1a9iBcgSVeTM0GlcqIby4OA89zh3Mn9lH/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Sep, Profit: Rs. 246\n"
+      "id": "sample-258",
+      "name": "258-09-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-15",
+      "profit_paise": 25800
     },
     {
-      "id": "1nrcfGx-hciQ6SWn8LTrpDwjlNKS9ut5C",
-      "name": "247-09-04.txt",
-      "url": "https://drive.google.com/file/d/1nrcfGx-hciQ6SWn8LTrpDwjlNKS9ut5C/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Sep, Profit: Rs. 247\n"
+      "id": "sample-259",
+      "name": "259-09-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-16",
+      "profit_paise": 25900
     },
     {
-      "id": "1HEDDktAXt93EQblbL1jf4P1x7kguEkil",
-      "name": "248-09-05.txt",
-      "url": "https://drive.google.com/file/d/1HEDDktAXt93EQblbL1jf4P1x7kguEkil/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Sep, Profit: Rs. 248\n"
+      "id": "sample-260",
+      "name": "260-09-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-17",
+      "profit_paise": 26000
     },
     {
-      "id": "1cnUsjE_Mi2J5OQeAO9ENccAMtxgP2S-b",
-      "name": "249-09-06.txt",
-      "url": "https://drive.google.com/file/d/1cnUsjE_Mi2J5OQeAO9ENccAMtxgP2S-b/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Sep, Profit: Rs. 249\n"
+      "id": "sample-261",
+      "name": "261-09-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-18",
+      "profit_paise": 26100
     },
     {
-      "id": "1ho8KAc1aTbNnp68JOOhPqiC67vN_uUSD",
-      "name": "250-09-07.txt",
-      "url": "https://drive.google.com/file/d/1ho8KAc1aTbNnp68JOOhPqiC67vN_uUSD/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Sep, Profit: Rs. 250\n"
+      "id": "sample-262",
+      "name": "262-09-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-19",
+      "profit_paise": 26200
     },
     {
-      "id": "1_LTqyb9zZcjveFhbxfsGH7hrcJ4DpoS5",
-      "name": "251-09-08.txt",
-      "url": "https://drive.google.com/file/d/1_LTqyb9zZcjveFhbxfsGH7hrcJ4DpoS5/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Sep, Profit: Rs. 251\n"
+      "id": "sample-263",
+      "name": "263-09-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-20",
+      "profit_paise": 26300
     },
     {
-      "id": "110uZgm9nnCOkH4IoEwghDwhJPnFD-j64",
-      "name": "252-09-09.txt",
-      "url": "https://drive.google.com/file/d/110uZgm9nnCOkH4IoEwghDwhJPnFD-j64/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Sep, Profit: Rs. 252\n"
+      "id": "sample-264",
+      "name": "264-09-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-21",
+      "profit_paise": 26400
     },
     {
-      "id": "1zykxcoBpmmKXJ6I2VJ_9Nk2eqZ0I2KZX",
-      "name": "253-09-10.txt",
-      "url": "https://drive.google.com/file/d/1zykxcoBpmmKXJ6I2VJ_9Nk2eqZ0I2KZX/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Sep, Profit: Rs. 253\n"
+      "id": "sample-265",
+      "name": "265-09-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-22",
+      "profit_paise": 26500
     },
     {
-      "id": "1CCKZmkYitKn2foKfKUV0G4e_br85ge3t",
-      "name": "254-09-11.txt",
-      "url": "https://drive.google.com/file/d/1CCKZmkYitKn2foKfKUV0G4e_br85ge3t/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Sep, Profit: Rs. 254\n"
+      "id": "sample-266",
+      "name": "266-09-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-23",
+      "profit_paise": 26600
     },
     {
-      "id": "1DBxL-g50UgQSEc9qzcx-4VjN-lddB5vO",
-      "name": "255-09-12.txt",
-      "url": "https://drive.google.com/file/d/1DBxL-g50UgQSEc9qzcx-4VjN-lddB5vO/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Sep, Profit: Rs. 255\n"
+      "id": "sample-267",
+      "name": "267-09-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-24",
+      "profit_paise": 26700
     },
     {
-      "id": "1-FzvHpZSEgroh8hDuMTibmLr1svQDlf-",
-      "name": "256-09-13.txt",
-      "url": "https://drive.google.com/file/d/1-FzvHpZSEgroh8hDuMTibmLr1svQDlf-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Sep, Profit: Rs. 256\n"
+      "id": "sample-268",
+      "name": "268-09-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-25",
+      "profit_paise": 26800
     },
     {
-      "id": "16ZvT6QXWoRJUKfplCvJL1BQdTKfFh_eY",
-      "name": "257-09-14.txt",
-      "url": "https://drive.google.com/file/d/16ZvT6QXWoRJUKfplCvJL1BQdTKfFh_eY/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Sep, Profit: Rs. 257\n"
+      "id": "sample-269",
+      "name": "269-09-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-26",
+      "profit_paise": 26900
     },
     {
-      "id": "15IA7T4yW-Uxn6iR8bEcMltY6uuLFiftV",
-      "name": "258-09-15.txt",
-      "url": "https://drive.google.com/file/d/15IA7T4yW-Uxn6iR8bEcMltY6uuLFiftV/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Sep, Profit: Rs. 258\n"
+      "id": "sample-270",
+      "name": "270-09-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-27",
+      "profit_paise": 27000
     },
     {
-      "id": "1TzrUe52-m7GhoZz1zjxxZg_FPF07lmTa",
-      "name": "259-09-16.txt",
-      "url": "https://drive.google.com/file/d/1TzrUe52-m7GhoZz1zjxxZg_FPF07lmTa/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Sep, Profit: Rs. 259\n"
+      "id": "sample-271",
+      "name": "271-09-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-28",
+      "profit_paise": 27100
     },
     {
-      "id": "1NNAEySAEVZ_Pr68tlFzBrXuwnZMgXg_i",
-      "name": "260-09-17.txt",
-      "url": "https://drive.google.com/file/d/1NNAEySAEVZ_Pr68tlFzBrXuwnZMgXg_i/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Sep, Profit: Rs. 260\n"
+      "id": "sample-272",
+      "name": "272-09-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-29",
+      "profit_paise": 27200
     },
     {
-      "id": "1m-3uiJPKIbs8d2Lze8VOIUYcbj7igOVj",
-      "name": "261-09-18.txt",
-      "url": "https://drive.google.com/file/d/1m-3uiJPKIbs8d2Lze8VOIUYcbj7igOVj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Sep, Profit: Rs. 261\n"
+      "id": "sample-273",
+      "name": "273-09-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-09-30",
+      "profit_paise": 27300
     },
     {
-      "id": "1k38rBT3BHbFLL90oEXCEeV9ejIeFr6hJ",
-      "name": "262-09-19.txt",
-      "url": "https://drive.google.com/file/d/1k38rBT3BHbFLL90oEXCEeV9ejIeFr6hJ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Sep, Profit: Rs. 262\n"
+      "id": "sample-274",
+      "name": "274-10-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-01",
+      "profit_paise": 27400
     },
     {
-      "id": "15NzyNRDhBhULTzF_SUy33uKJ8uP9H1b-",
-      "name": "263-09-20.txt",
-      "url": "https://drive.google.com/file/d/15NzyNRDhBhULTzF_SUy33uKJ8uP9H1b-/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Sep, Profit: Rs. 263\n"
+      "id": "sample-275",
+      "name": "275-10-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-02",
+      "profit_paise": 27500
     },
     {
-      "id": "19ONsLTHUZSYoaFsK7CDjeuHfnVFbYi-t",
-      "name": "264-09-21.txt",
-      "url": "https://drive.google.com/file/d/19ONsLTHUZSYoaFsK7CDjeuHfnVFbYi-t/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Sep, Profit: Rs. 264\n"
+      "id": "sample-276",
+      "name": "276-10-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-03",
+      "profit_paise": 27600
     },
     {
-      "id": "1GoBkin0JuJWxnU8e9UafRErSh4C9Wkt0",
-      "name": "265-09-22.txt",
-      "url": "https://drive.google.com/file/d/1GoBkin0JuJWxnU8e9UafRErSh4C9Wkt0/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Sep, Profit: Rs. 265\n"
+      "id": "sample-277",
+      "name": "277-10-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-04",
+      "profit_paise": 27700
     },
     {
-      "id": "1H0sqyYpC4NiHHOR65jcaqtU15eso1rvy",
-      "name": "266-09-23.txt",
-      "url": "https://drive.google.com/file/d/1H0sqyYpC4NiHHOR65jcaqtU15eso1rvy/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Sep, Profit: Rs. 266\n"
+      "id": "sample-278",
+      "name": "278-10-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-05",
+      "profit_paise": 27800
     },
     {
-      "id": "1AoxmiKytuScM1CX5zWs8f-uaN-Pozvt9",
-      "name": "267-09-24.txt",
-      "url": "https://drive.google.com/file/d/1AoxmiKytuScM1CX5zWs8f-uaN-Pozvt9/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Sep, Profit: Rs. 267\n"
+      "id": "sample-279",
+      "name": "279-10-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-06",
+      "profit_paise": 27900
     },
     {
-      "id": "1BtxKVj7ygZhBILtTZw5Dh9jWRGkYSaPt",
-      "name": "268-09-25.txt",
-      "url": "https://drive.google.com/file/d/1BtxKVj7ygZhBILtTZw5Dh9jWRGkYSaPt/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Sep, Profit: Rs. 268\n"
+      "id": "sample-280",
+      "name": "280-10-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-07",
+      "profit_paise": 28000
     },
     {
-      "id": "1_2v1xeoFZWeSi9v8gnejcXUpVmdW_oH0",
-      "name": "269-09-26.txt",
-      "url": "https://drive.google.com/file/d/1_2v1xeoFZWeSi9v8gnejcXUpVmdW_oH0/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Sep, Profit: Rs. 269\n"
+      "id": "sample-281",
+      "name": "281-10-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-08",
+      "profit_paise": 28100
     },
     {
-      "id": "1xHW9_BUhmz9iwfQN1Ga2DVIcS1k_31EA",
-      "name": "270-09-27.txt",
-      "url": "https://drive.google.com/file/d/1xHW9_BUhmz9iwfQN1Ga2DVIcS1k_31EA/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Sep, Profit: Rs. 270\n"
+      "id": "sample-282",
+      "name": "282-10-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-09",
+      "profit_paise": 28200
     },
     {
-      "id": "1Qv2B9I34ELrHSbu3qaDt-8M-Dh_AANSc",
-      "name": "271-09-28.txt",
-      "url": "https://drive.google.com/file/d/1Qv2B9I34ELrHSbu3qaDt-8M-Dh_AANSc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Sep, Profit: Rs. 271\n"
+      "id": "sample-283",
+      "name": "283-10-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-10",
+      "profit_paise": 28300
     },
     {
-      "id": "1vGxuByPDP641yAnDj5XoftTR_zWTv29F",
-      "name": "272-09-29.txt",
-      "url": "https://drive.google.com/file/d/1vGxuByPDP641yAnDj5XoftTR_zWTv29F/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Sep, Profit: Rs. 272\n"
+      "id": "sample-284",
+      "name": "284-10-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-11",
+      "profit_paise": 28400
     },
     {
-      "id": "1mGrvcZXu3dJEtoleimwtyw3gERyKWdDW",
-      "name": "273-09-30.txt",
-      "url": "https://drive.google.com/file/d/1mGrvcZXu3dJEtoleimwtyw3gERyKWdDW/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Sep, Profit: Rs. 273\n"
+      "id": "sample-285",
+      "name": "285-10-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-12",
+      "profit_paise": 28500
     },
     {
-      "id": "1U0fnnbAytcbG-Vkzse6Vtg6MItYJXUtE",
-      "name": "274-10-01.txt",
-      "url": "https://drive.google.com/file/d/1U0fnnbAytcbG-Vkzse6Vtg6MItYJXUtE/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Oct, Profit: Rs. 274\n"
+      "id": "sample-286",
+      "name": "286-10-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-13",
+      "profit_paise": 28600
     },
     {
-      "id": "1OO74TKVVG0bDHq8igDDv6Qqyhmv-qHvJ",
-      "name": "275-10-02.txt",
-      "url": "https://drive.google.com/file/d/1OO74TKVVG0bDHq8igDDv6Qqyhmv-qHvJ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Oct, Profit: Rs. 275\n"
+      "id": "sample-287",
+      "name": "287-10-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-14",
+      "profit_paise": 28700
     },
     {
-      "id": "1MDsAakSiDQhg8c-9hvLDXgJuhVrR_vnS",
-      "name": "276-10-03.txt",
-      "url": "https://drive.google.com/file/d/1MDsAakSiDQhg8c-9hvLDXgJuhVrR_vnS/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Oct, Profit: Rs. 276\n"
+      "id": "sample-288",
+      "name": "288-10-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-15",
+      "profit_paise": 28800
     },
     {
-      "id": "1BAV37TSXnWHGogi4lrkjyOLR5CIvVjBJ",
-      "name": "277-10-04.txt",
-      "url": "https://drive.google.com/file/d/1BAV37TSXnWHGogi4lrkjyOLR5CIvVjBJ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Oct, Profit: Rs. 277\n"
+      "id": "sample-289",
+      "name": "289-10-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-16",
+      "profit_paise": 28900
     },
     {
-      "id": "19RgHCvZ2XM6XDZpxlJGGjUd777uyqbhS",
-      "name": "278-10-05.txt",
-      "url": "https://drive.google.com/file/d/19RgHCvZ2XM6XDZpxlJGGjUd777uyqbhS/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Oct, Profit: Rs. 278\n"
+      "id": "sample-290",
+      "name": "290-10-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-17",
+      "profit_paise": 29000
     },
     {
-      "id": "1edtX9fEj4VQ0UypTQwqxh5tSkI36V9xr",
-      "name": "279-10-06.txt",
-      "url": "https://drive.google.com/file/d/1edtX9fEj4VQ0UypTQwqxh5tSkI36V9xr/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Oct, Profit: Rs. 279\n"
+      "id": "sample-291",
+      "name": "291-10-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-18",
+      "profit_paise": 29100
     },
     {
-      "id": "1HJoxKvh4P3Jh_zPSImzA59CmewQo40Zj",
-      "name": "280-10-07.txt",
-      "url": "https://drive.google.com/file/d/1HJoxKvh4P3Jh_zPSImzA59CmewQo40Zj/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Oct, Profit: Rs. 280\n"
+      "id": "sample-292",
+      "name": "292-10-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-19",
+      "profit_paise": 29200
     },
     {
-      "id": "1Bp6AQK1fwY1MpdTffVNzI9sGp9KwET1e",
-      "name": "281-10-08.txt",
-      "url": "https://drive.google.com/file/d/1Bp6AQK1fwY1MpdTffVNzI9sGp9KwET1e/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Oct, Profit: Rs. 281\n"
+      "id": "sample-293",
+      "name": "293-10-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-20",
+      "profit_paise": 29300
     },
     {
-      "id": "1XDPHvon0CBEf4l00jUDISAGopUrVnoNJ",
-      "name": "282-10-09.txt",
-      "url": "https://drive.google.com/file/d/1XDPHvon0CBEf4l00jUDISAGopUrVnoNJ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Oct, Profit: Rs. 282\n"
+      "id": "sample-294",
+      "name": "294-10-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-21",
+      "profit_paise": 29400
     },
     {
-      "id": "1gPVqIidmbzsY7mBZifEIwCcedtDl-iHR",
-      "name": "283-10-10.txt",
-      "url": "https://drive.google.com/file/d/1gPVqIidmbzsY7mBZifEIwCcedtDl-iHR/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Oct, Profit: Rs. 283\n"
+      "id": "sample-295",
+      "name": "295-10-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-22",
+      "profit_paise": 29500
     },
     {
-      "id": "1U2VoWmtE5dOS7Qhy2g5CyStQLWgd-Z1z",
-      "name": "284-10-11.txt",
-      "url": "https://drive.google.com/file/d/1U2VoWmtE5dOS7Qhy2g5CyStQLWgd-Z1z/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Oct, Profit: Rs. 284\n"
+      "id": "sample-296",
+      "name": "296-10-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-23",
+      "profit_paise": 29600
     },
     {
-      "id": "1ll_ibatLCrTkGcL8SaYshKdUyQveDSzN",
-      "name": "285-10-12.txt",
-      "url": "https://drive.google.com/file/d/1ll_ibatLCrTkGcL8SaYshKdUyQveDSzN/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Oct, Profit: Rs. 285\n"
+      "id": "sample-297",
+      "name": "297-10-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-24",
+      "profit_paise": 29700
     },
     {
-      "id": "1iM52_0YCSoo0jVTJSaE-uaEDpTbEYDEM",
-      "name": "286-10-13.txt",
-      "url": "https://drive.google.com/file/d/1iM52_0YCSoo0jVTJSaE-uaEDpTbEYDEM/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Oct, Profit: Rs. 286\n"
+      "id": "sample-298",
+      "name": "298-10-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-25",
+      "profit_paise": 29800
     },
     {
-      "id": "1Vw1B4nCXA7LsGs9WFdsGMmQBVesjsa8h",
-      "name": "287-10-14.txt",
-      "url": "https://drive.google.com/file/d/1Vw1B4nCXA7LsGs9WFdsGMmQBVesjsa8h/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Oct, Profit: Rs. 287\n"
+      "id": "sample-299",
+      "name": "299-10-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-26",
+      "profit_paise": 29900
     },
     {
-      "id": "1EVCX012U2T3UZkbkNYCS-O4-303jK-5F",
-      "name": "288-10-15.txt",
-      "url": "https://drive.google.com/file/d/1EVCX012U2T3UZkbkNYCS-O4-303jK-5F/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Oct, Profit: Rs. 288\n"
+      "id": "sample-300",
+      "name": "300-10-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-27",
+      "profit_paise": 30000
     },
     {
-      "id": "19vszX9V7j-M9prXBAKQeAtmprr69Vter",
-      "name": "289-10-16.txt",
-      "url": "https://drive.google.com/file/d/19vszX9V7j-M9prXBAKQeAtmprr69Vter/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Oct, Profit: Rs. 289\n"
+      "id": "sample-301",
+      "name": "301-10-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-28",
+      "profit_paise": 30100
     },
     {
-      "id": "1gpOdFAY3QU-ZXzudvOAlNFNBILPLv5Bf",
-      "name": "290-10-17.txt",
-      "url": "https://drive.google.com/file/d/1gpOdFAY3QU-ZXzudvOAlNFNBILPLv5Bf/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Oct, Profit: Rs. 290\n"
+      "id": "sample-302",
+      "name": "302-10-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-29",
+      "profit_paise": 30200
     },
     {
-      "id": "1VBFi9O88z0fZtVzX7H62MUzKVz2PmNm6",
-      "name": "291-10-18.txt",
-      "url": "https://drive.google.com/file/d/1VBFi9O88z0fZtVzX7H62MUzKVz2PmNm6/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Oct, Profit: Rs. 291\n"
+      "id": "sample-303",
+      "name": "303-10-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-30",
+      "profit_paise": 30300
     },
     {
-      "id": "1Ji-oyuSXyrcuwyiOMHv8zrOcOdnA8RFo",
-      "name": "292-10-19.txt",
-      "url": "https://drive.google.com/file/d/1Ji-oyuSXyrcuwyiOMHv8zrOcOdnA8RFo/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Oct, Profit: Rs. 292\n"
+      "id": "sample-304",
+      "name": "304-10-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-10-31",
+      "profit_paise": 30400
     },
     {
-      "id": "1APUb7fxjjhXUazTWeVB1fZedVanaQB_Q",
-      "name": "293-10-20.txt",
-      "url": "https://drive.google.com/file/d/1APUb7fxjjhXUazTWeVB1fZedVanaQB_Q/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Oct, Profit: Rs. 293\n"
+      "id": "sample-305",
+      "name": "305-11-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-01",
+      "profit_paise": 30500
     },
     {
-      "id": "1CONGYUbDKkX676GuH5LRcq3wiI5FYOuV",
-      "name": "294-10-21.txt",
-      "url": "https://drive.google.com/file/d/1CONGYUbDKkX676GuH5LRcq3wiI5FYOuV/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Oct, Profit: Rs. 294\n"
+      "id": "sample-306",
+      "name": "306-11-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-02",
+      "profit_paise": 30600
     },
     {
-      "id": "16vX8nqpIIvAORSEfVpLV885TDv0aedGC",
-      "name": "295-10-22.txt",
-      "url": "https://drive.google.com/file/d/16vX8nqpIIvAORSEfVpLV885TDv0aedGC/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Oct, Profit: Rs. 295\n"
+      "id": "sample-307",
+      "name": "307-11-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-03",
+      "profit_paise": 30700
     },
     {
-      "id": "12Lo9cRp7hoPyEY0cXrQtF_9ikezeLkNB",
-      "name": "296-10-23.txt",
-      "url": "https://drive.google.com/file/d/12Lo9cRp7hoPyEY0cXrQtF_9ikezeLkNB/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Oct, Profit: Rs. 296\n"
+      "id": "sample-308",
+      "name": "308-11-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-04",
+      "profit_paise": 30800
     },
     {
-      "id": "1o15KbzfAkKgLwHe06HfZTAbr_x2Nsx-6",
-      "name": "297-10-24.txt",
-      "url": "https://drive.google.com/file/d/1o15KbzfAkKgLwHe06HfZTAbr_x2Nsx-6/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Oct, Profit: Rs. 297\n"
+      "id": "sample-309",
+      "name": "309-11-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-05",
+      "profit_paise": 30900
     },
     {
-      "id": "1Dn-J6Wz2-AhqBz0TS_9uaqdEthXgQ-Jb",
-      "name": "298-10-25.txt",
-      "url": "https://drive.google.com/file/d/1Dn-J6Wz2-AhqBz0TS_9uaqdEthXgQ-Jb/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Oct, Profit: Rs. 298\n"
+      "id": "sample-310",
+      "name": "310-11-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-06",
+      "profit_paise": 31000
     },
     {
-      "id": "1ANlxqjW2_MsL2YebC9ObJW72rtK1aefz",
-      "name": "299-10-26.txt",
-      "url": "https://drive.google.com/file/d/1ANlxqjW2_MsL2YebC9ObJW72rtK1aefz/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Oct, Profit: Rs. 299\n"
+      "id": "sample-311",
+      "name": "311-11-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-07",
+      "profit_paise": 31100
     },
     {
-      "id": "1bSseD2BEy3z-3dJWmBKBmJbH22EQrEgo",
-      "name": "300-10-27.txt",
-      "url": "https://drive.google.com/file/d/1bSseD2BEy3z-3dJWmBKBmJbH22EQrEgo/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Oct, Profit: Rs. 300\n"
+      "id": "sample-312",
+      "name": "312-11-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-08",
+      "profit_paise": 31200
     },
     {
-      "id": "19KwoMbXx6Kl90kpeY39Dn5xkb41SmyEA",
-      "name": "301-10-28.txt",
-      "url": "https://drive.google.com/file/d/19KwoMbXx6Kl90kpeY39Dn5xkb41SmyEA/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Oct, Profit: Rs. 301\n"
+      "id": "sample-313",
+      "name": "313-11-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-09",
+      "profit_paise": 31300
     },
     {
-      "id": "1sY5t3FYjiNLg5_5ye0DBb4ZmpaBhN4nw",
-      "name": "302-10-29.txt",
-      "url": "https://drive.google.com/file/d/1sY5t3FYjiNLg5_5ye0DBb4ZmpaBhN4nw/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Oct, Profit: Rs. 302\n"
+      "id": "sample-314",
+      "name": "314-11-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-10",
+      "profit_paise": 31400
     },
     {
-      "id": "1crAS-r3JHq9Fiu0Xa5PCq3UMP7h4nj52",
-      "name": "303-10-30.txt",
-      "url": "https://drive.google.com/file/d/1crAS-r3JHq9Fiu0Xa5PCq3UMP7h4nj52/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Oct, Profit: Rs. 303\n"
+      "id": "sample-315",
+      "name": "315-11-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-11",
+      "profit_paise": 31500
     },
     {
-      "id": "1pjtPUiriPKO_u5Fs9mzvGXtkaQxKpg56",
-      "name": "304-10-31.txt",
-      "url": "https://drive.google.com/file/d/1pjtPUiriPKO_u5Fs9mzvGXtkaQxKpg56/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 Oct, Profit: Rs. 304\n"
+      "id": "sample-316",
+      "name": "316-11-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-12",
+      "profit_paise": 31600
     },
     {
-      "id": "19oL_7Lv7BXs5TyGnk3sntFl9kckV61DE",
-      "name": "305-11-01.txt",
-      "url": "https://drive.google.com/file/d/19oL_7Lv7BXs5TyGnk3sntFl9kckV61DE/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Nov, Profit: Rs. 305\n"
+      "id": "sample-317",
+      "name": "317-11-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-13",
+      "profit_paise": 31700
     },
     {
-      "id": "1ywGlPyhXlll_lQZZ8yRFW14kBL2hbS_l",
-      "name": "306-11-02.txt",
-      "url": "https://drive.google.com/file/d/1ywGlPyhXlll_lQZZ8yRFW14kBL2hbS_l/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Nov, Profit: Rs. 306\n"
+      "id": "sample-318",
+      "name": "318-11-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-14",
+      "profit_paise": 31800
     },
     {
-      "id": "1THU4Dk9LYEvUqBLk82Dn1PQdjzTG_YTS",
-      "name": "307-11-03.txt",
-      "url": "https://drive.google.com/file/d/1THU4Dk9LYEvUqBLk82Dn1PQdjzTG_YTS/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Nov, Profit: Rs. 307\n"
+      "id": "sample-319",
+      "name": "319-11-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-15",
+      "profit_paise": 31900
     },
     {
-      "id": "1x5ykB88zdqF53Z7mckgCfoLoaK9NfUj1",
-      "name": "308-11-04.txt",
-      "url": "https://drive.google.com/file/d/1x5ykB88zdqF53Z7mckgCfoLoaK9NfUj1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Nov, Profit: Rs. 308\n"
+      "id": "sample-320",
+      "name": "320-11-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-16",
+      "profit_paise": 32000
     },
     {
-      "id": "1fUNnMu1FMBliFO79L15qAkK14IMXuXtp",
-      "name": "309-11-05.txt",
-      "url": "https://drive.google.com/file/d/1fUNnMu1FMBliFO79L15qAkK14IMXuXtp/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Nov, Profit: Rs. 309\n"
+      "id": "sample-321",
+      "name": "321-11-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-17",
+      "profit_paise": 32100
     },
     {
-      "id": "1EqsW9J3JynxV3tlUbqTEaRT9j7uCOmM7",
-      "name": "310-11-06.txt",
-      "url": "https://drive.google.com/file/d/1EqsW9J3JynxV3tlUbqTEaRT9j7uCOmM7/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Nov, Profit: Rs. 310\n"
+      "id": "sample-322",
+      "name": "322-11-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-18",
+      "profit_paise": 32200
     },
     {
-      "id": "1ym7VyobH6mmb03ko3z2HwUs7GXILOPoO",
-      "name": "311-11-07.txt",
-      "url": "https://drive.google.com/file/d/1ym7VyobH6mmb03ko3z2HwUs7GXILOPoO/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Nov, Profit: Rs. 311\n"
+      "id": "sample-323",
+      "name": "323-11-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-19",
+      "profit_paise": 32300
     },
     {
-      "id": "13IUQGNHFDSTQviis3iQQgoQ5vEaVklKI",
-      "name": "312-11-08.txt",
-      "url": "https://drive.google.com/file/d/13IUQGNHFDSTQviis3iQQgoQ5vEaVklKI/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Nov, Profit: Rs. 312\n"
+      "id": "sample-324",
+      "name": "324-11-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-20",
+      "profit_paise": 32400
     },
     {
-      "id": "1qkbHFsk6qtzJzObZ0_aREqIvbi8v2GcB",
-      "name": "313-11-09.txt",
-      "url": "https://drive.google.com/file/d/1qkbHFsk6qtzJzObZ0_aREqIvbi8v2GcB/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Nov, Profit: Rs. 313\n"
+      "id": "sample-325",
+      "name": "325-11-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-21",
+      "profit_paise": 32500
     },
     {
-      "id": "1qsQSGLJt1ln0wJDlth4jdBvETTKSWdTs",
-      "name": "314-11-10.txt",
-      "url": "https://drive.google.com/file/d/1qsQSGLJt1ln0wJDlth4jdBvETTKSWdTs/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Nov, Profit: Rs. 314\n"
+      "id": "sample-326",
+      "name": "326-11-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-22",
+      "profit_paise": 32600
     },
     {
-      "id": "1fHHGAm_BRt9FmXjGvsO0th_IwI_k9Ffz",
-      "name": "315-11-11.txt",
-      "url": "https://drive.google.com/file/d/1fHHGAm_BRt9FmXjGvsO0th_IwI_k9Ffz/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Nov, Profit: Rs. 315\n"
+      "id": "sample-327",
+      "name": "327-11-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-23",
+      "profit_paise": 32700
     },
     {
-      "id": "1rZhqcVloFnPqe9p9A_dECM_dxWP3rM1F",
-      "name": "316-11-12.txt",
-      "url": "https://drive.google.com/file/d/1rZhqcVloFnPqe9p9A_dECM_dxWP3rM1F/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Nov, Profit: Rs. 316\n"
+      "id": "sample-328",
+      "name": "328-11-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-24",
+      "profit_paise": 32800
     },
     {
-      "id": "16iLubKj-7t3tkSgLGcppNYqsTlK7H7zh",
-      "name": "317-11-13.txt",
-      "url": "https://drive.google.com/file/d/16iLubKj-7t3tkSgLGcppNYqsTlK7H7zh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Nov, Profit: Rs. 317\n"
+      "id": "sample-329",
+      "name": "329-11-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-25",
+      "profit_paise": 32900
     },
     {
-      "id": "10Hi5GGGOba-Jqs6C27rtX-vTHMxWukSs",
-      "name": "318-11-14.txt",
-      "url": "https://drive.google.com/file/d/10Hi5GGGOba-Jqs6C27rtX-vTHMxWukSs/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Nov, Profit: Rs. 318\n"
+      "id": "sample-330",
+      "name": "330-11-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-26",
+      "profit_paise": 33000
     },
     {
-      "id": "1ELObqCcsIYk3sxyQAkBOZyucstB652GC",
-      "name": "319-11-15.txt",
-      "url": "https://drive.google.com/file/d/1ELObqCcsIYk3sxyQAkBOZyucstB652GC/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Nov, Profit: Rs. 319\n"
+      "id": "sample-331",
+      "name": "331-11-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-27",
+      "profit_paise": 33100
     },
     {
-      "id": "11f6he41qxFwGiPu2CojbvVx3cz5ATbIF",
-      "name": "320-11-16.txt",
-      "url": "https://drive.google.com/file/d/11f6he41qxFwGiPu2CojbvVx3cz5ATbIF/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Nov, Profit: Rs. 320\n"
+      "id": "sample-332",
+      "name": "332-11-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-28",
+      "profit_paise": 33200
     },
     {
-      "id": "1hP2rw7mqV5o4l7Gw3QArieu57K941WCZ",
-      "name": "321-11-17.txt",
-      "url": "https://drive.google.com/file/d/1hP2rw7mqV5o4l7Gw3QArieu57K941WCZ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Nov, Profit: Rs. 321\n"
+      "id": "sample-333",
+      "name": "333-11-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-29",
+      "profit_paise": 33300
     },
     {
-      "id": "157TGgXi5Nudpwd4WZivPRS0VoLd1KEez",
-      "name": "322-11-18.txt",
-      "url": "https://drive.google.com/file/d/157TGgXi5Nudpwd4WZivPRS0VoLd1KEez/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Nov, Profit: Rs. 322\n"
+      "id": "sample-334",
+      "name": "334-11-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-11-30",
+      "profit_paise": 33400
     },
     {
-      "id": "1vsZPtMvIKAXu7_mghVeUMnfBdH0Rk1CA",
-      "name": "323-11-19.txt",
-      "url": "https://drive.google.com/file/d/1vsZPtMvIKAXu7_mghVeUMnfBdH0Rk1CA/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Nov, Profit: Rs. 323\n"
+      "id": "sample-335",
+      "name": "335-12-01.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-01",
+      "profit_paise": 33500
     },
     {
-      "id": "1539oOFLgPP6buvtRLPSrm7w1EV0cPRc2",
-      "name": "324-11-20.txt",
-      "url": "https://drive.google.com/file/d/1539oOFLgPP6buvtRLPSrm7w1EV0cPRc2/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Nov, Profit: Rs. 324\n"
+      "id": "sample-336",
+      "name": "336-12-02.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-02",
+      "profit_paise": 33600
     },
     {
-      "id": "1dubuJ4Y9CeS9DjW1x50Pe0yWETADcf4J",
-      "name": "325-11-21.txt",
-      "url": "https://drive.google.com/file/d/1dubuJ4Y9CeS9DjW1x50Pe0yWETADcf4J/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Nov, Profit: Rs. 325\n"
+      "id": "sample-337",
+      "name": "337-12-03.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-03",
+      "profit_paise": 33700
     },
     {
-      "id": "1q8D1lQ_GbuBe6WR4YHSkfSxVchN-4O7h",
-      "name": "326-11-22.txt",
-      "url": "https://drive.google.com/file/d/1q8D1lQ_GbuBe6WR4YHSkfSxVchN-4O7h/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Nov, Profit: Rs. 326\n"
+      "id": "sample-338",
+      "name": "338-12-04.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-04",
+      "profit_paise": 33800
     },
     {
-      "id": "1AhPuKAC_UYySM_vkd2Z8G5NbSkRnAd6Q",
-      "name": "327-11-23.txt",
-      "url": "https://drive.google.com/file/d/1AhPuKAC_UYySM_vkd2Z8G5NbSkRnAd6Q/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Nov, Profit: Rs. 327\n"
+      "id": "sample-339",
+      "name": "339-12-05.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-05",
+      "profit_paise": 33900
     },
     {
-      "id": "1he9S9y_GumQ8Q9ydS3qnjhgdBdZn11Km",
-      "name": "328-11-24.txt",
-      "url": "https://drive.google.com/file/d/1he9S9y_GumQ8Q9ydS3qnjhgdBdZn11Km/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Nov, Profit: Rs. 328\n"
+      "id": "sample-340",
+      "name": "340-12-06.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-06",
+      "profit_paise": 34000
     },
     {
-      "id": "1FPoYNIPH7gYxidP5BdXPNjkEOnOLu8WX",
-      "name": "329-11-25.txt",
-      "url": "https://drive.google.com/file/d/1FPoYNIPH7gYxidP5BdXPNjkEOnOLu8WX/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Nov, Profit: Rs. 329\n"
+      "id": "sample-341",
+      "name": "341-12-07.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-07",
+      "profit_paise": 34100
     },
     {
-      "id": "1EaMFBXs3FRnVikPNWUYMGZwBWc647Zc9",
-      "name": "330-11-26.txt",
-      "url": "https://drive.google.com/file/d/1EaMFBXs3FRnVikPNWUYMGZwBWc647Zc9/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Nov, Profit: Rs. 330\n"
+      "id": "sample-342",
+      "name": "342-12-08.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-08",
+      "profit_paise": 34200
     },
     {
-      "id": "1Ojp0NcpdUn6w8beohLAA4RsHyYLwChBK",
-      "name": "331-11-27.txt",
-      "url": "https://drive.google.com/file/d/1Ojp0NcpdUn6w8beohLAA4RsHyYLwChBK/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Nov, Profit: Rs. 331\n"
+      "id": "sample-343",
+      "name": "343-12-09.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-09",
+      "profit_paise": 34300
     },
     {
-      "id": "1p8jTkxCwAerLhsnrBoiZCVJSVRbXO2mK",
-      "name": "332-11-28.txt",
-      "url": "https://drive.google.com/file/d/1p8jTkxCwAerLhsnrBoiZCVJSVRbXO2mK/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Nov, Profit: Rs. 332\n"
+      "id": "sample-344",
+      "name": "344-12-10.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-10",
+      "profit_paise": 34400
     },
     {
-      "id": "1KufUXhnFigidQuBCtrDJKj3zCqJ7bJA3",
-      "name": "333-11-29.txt",
-      "url": "https://drive.google.com/file/d/1KufUXhnFigidQuBCtrDJKj3zCqJ7bJA3/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Nov, Profit: Rs. 333\n"
+      "id": "sample-345",
+      "name": "345-12-11.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-11",
+      "profit_paise": 34500
     },
     {
-      "id": "1-tIU5jfVEOgi24IPvTSVkPXss6F6BOJc",
-      "name": "334-11-30.txt",
-      "url": "https://drive.google.com/file/d/1-tIU5jfVEOgi24IPvTSVkPXss6F6BOJc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Nov, Profit: Rs. 334\n"
+      "id": "sample-346",
+      "name": "346-12-12.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-12",
+      "profit_paise": 34600
     },
     {
-      "id": "18o0Lv_Tp6ML5CaQSGJWvzqJ2qm6FsbnZ",
-      "name": "335-12-01.txt",
-      "url": "https://drive.google.com/file/d/18o0Lv_Tp6ML5CaQSGJWvzqJ2qm6FsbnZ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 1 Dec, Profit: Rs. 335\n"
+      "id": "sample-347",
+      "name": "347-12-13.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-13",
+      "profit_paise": 34700
     },
     {
-      "id": "1hO0eoUVaD1GO0GH857s36s4phKY_kv4W",
-      "name": "336-12-02.txt",
-      "url": "https://drive.google.com/file/d/1hO0eoUVaD1GO0GH857s36s4phKY_kv4W/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 2 Dec, Profit: Rs. 336\n"
+      "id": "sample-348",
+      "name": "348-12-14.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-14",
+      "profit_paise": 34800
     },
     {
-      "id": "1sJJeJZjm_R5_p_81J8Z_pnZFh-AlW71U",
-      "name": "337-12-03.txt",
-      "url": "https://drive.google.com/file/d/1sJJeJZjm_R5_p_81J8Z_pnZFh-AlW71U/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 3 Dec, Profit: Rs. 337\n"
+      "id": "sample-349",
+      "name": "349-12-15.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-15",
+      "profit_paise": 34900
     },
     {
-      "id": "1-2L6wZ2iVjH3FzxHzz3J2GHSP1CqvK0Z",
-      "name": "338-12-04.txt",
-      "url": "https://drive.google.com/file/d/1-2L6wZ2iVjH3FzxHzz3J2GHSP1CqvK0Z/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 4 Dec, Profit: Rs. 338\n"
+      "id": "sample-350",
+      "name": "350-12-16.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-16",
+      "profit_paise": 35000
     },
     {
-      "id": "1n0pKO3sXG6HvZTV8hzucHpDnJofJ0sfp",
-      "name": "339-12-05.txt",
-      "url": "https://drive.google.com/file/d/1n0pKO3sXG6HvZTV8hzucHpDnJofJ0sfp/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 5 Dec, Profit: Rs. 339\n"
+      "id": "sample-351",
+      "name": "351-12-17.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-17",
+      "profit_paise": 35100
     },
     {
-      "id": "1K996PUsm3Whp6K40CuVceL5XvaR9T-3b",
-      "name": "340-12-06.txt",
-      "url": "https://drive.google.com/file/d/1K996PUsm3Whp6K40CuVceL5XvaR9T-3b/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 6 Dec, Profit: Rs. 340\n"
+      "id": "sample-352",
+      "name": "352-12-18.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-18",
+      "profit_paise": 35200
     },
     {
-      "id": "15tQcGpuOVXaj6V_RbXQOyXsjoY2XOnzh",
-      "name": "341-12-07.txt",
-      "url": "https://drive.google.com/file/d/15tQcGpuOVXaj6V_RbXQOyXsjoY2XOnzh/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 7 Dec, Profit: Rs. 341\n"
-    },
-    {
-      "id": "1xcu8Iz-8aIeH5Oug8sn9l4d2NkeK-wfl",
-      "name": "342-12-08.txt",
-      "url": "https://drive.google.com/file/d/1xcu8Iz-8aIeH5Oug8sn9l4d2NkeK-wfl/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 8 Dec, Profit: Rs. 342\n"
-    },
-    {
-      "id": "1HI6a5x2CaFyh7o5yv9SR9AI-GwB99Nhc",
-      "name": "343-12-09.txt",
-      "url": "https://drive.google.com/file/d/1HI6a5x2CaFyh7o5yv9SR9AI-GwB99Nhc/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 9 Dec, Profit: Rs. 343\n"
-    },
-    {
-      "id": "143rbJKTo9FhqKWm4zqYxA5u2vqDF-FCz",
-      "name": "344-12-10.txt",
-      "url": "https://drive.google.com/file/d/143rbJKTo9FhqKWm4zqYxA5u2vqDF-FCz/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 10 Dec, Profit: Rs. 344\n"
-    },
-    {
-      "id": "1mYlQU4-9JmU24MY6cFdDUPffHnKlGHk0",
-      "name": "345-12-11.txt",
-      "url": "https://drive.google.com/file/d/1mYlQU4-9JmU24MY6cFdDUPffHnKlGHk0/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 11 Dec, Profit: Rs. 345\n"
-    },
-    {
-      "id": "1QMpYVMO5vkRINrSb9CSNVWBE33o-4fDd",
-      "name": "346-12-12.txt",
-      "url": "https://drive.google.com/file/d/1QMpYVMO5vkRINrSb9CSNVWBE33o-4fDd/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 12 Dec, Profit: Rs. 346\n"
-    },
-    {
-      "id": "1_oPKo4ZW69IyWPtuxIWmhISPrurhj5A8",
-      "name": "347-12-13.txt",
-      "url": "https://drive.google.com/file/d/1_oPKo4ZW69IyWPtuxIWmhISPrurhj5A8/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 13 Dec, Profit: Rs. 347\n"
-    },
-    {
-      "id": "1CQ5eE81XjiqEBfVXJCgWvpLCyG2iCx_z",
-      "name": "348-12-14.txt",
-      "url": "https://drive.google.com/file/d/1CQ5eE81XjiqEBfVXJCgWvpLCyG2iCx_z/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 14 Dec, Profit: Rs. 348\n"
-    },
-    {
-      "id": "1eBJ8r65Y86MDFiFeH3HG9PwmdI5ydhmz",
-      "name": "349-12-15.txt",
-      "url": "https://drive.google.com/file/d/1eBJ8r65Y86MDFiFeH3HG9PwmdI5ydhmz/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 15 Dec, Profit: Rs. 349\n"
-    },
-    {
-      "id": "1NdPtp25oQuMtyqco74ugqR1hygeBDDB_",
-      "name": "350-12-16.txt",
-      "url": "https://drive.google.com/file/d/1NdPtp25oQuMtyqco74ugqR1hygeBDDB_/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 16 Dec, Profit: Rs. 350\n"
-    },
-    {
-      "id": "1xw8BH01-uolE6jEZrAJofd8CSe2927S1",
-      "name": "351-12-17.txt",
-      "url": "https://drive.google.com/file/d/1xw8BH01-uolE6jEZrAJofd8CSe2927S1/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 17 Dec, Profit: Rs. 351\n"
-    },
-    {
-      "id": "1lH925OO2b73w8kuH2uzIB9SE8UCJK-BM",
-      "name": "352-12-18.txt",
-      "url": "https://drive.google.com/file/d/1lH925OO2b73w8kuH2uzIB9SE8UCJK-BM/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 18 Dec, Profit: Rs. 352\n"
-    },
-    {
-      "id": "1d2JkuMwsbRuxiEwPCwCN1a-C6EgZviDu",
-      "name": "353-12-19.txt",
-      "url": "https://drive.google.com/file/d/1d2JkuMwsbRuxiEwPCwCN1a-C6EgZviDu/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 19 Dec, Profit: Rs. 353\n"
-    },
-    {
-      "id": "1DAwQ28uEAzySezEDfkWNACY4c9YHO8jT",
-      "name": "354-12-20.txt",
-      "url": "https://drive.google.com/file/d/1DAwQ28uEAzySezEDfkWNACY4c9YHO8jT/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 20 Dec, Profit: Rs. 354\n"
-    },
-    {
-      "id": "1563Qm3fEf76NcBSOYLhl8n-d1nVoJ44m",
-      "name": "355-12-21.txt",
-      "url": "https://drive.google.com/file/d/1563Qm3fEf76NcBSOYLhl8n-d1nVoJ44m/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 21 Dec, Profit: Rs. 355\n"
-    },
-    {
-      "id": "1m30ysxB7cgD4Cv4iaoWE34I03iRpBHlZ",
-      "name": "356-12-22.txt",
-      "url": "https://drive.google.com/file/d/1m30ysxB7cgD4Cv4iaoWE34I03iRpBHlZ/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 22 Dec, Profit: Rs. 356\n"
-    },
-    {
-      "id": "1sfVRa1C-TtuGGuFEUgmbIjNqmGX5fe3G",
-      "name": "357-12-23.txt",
-      "url": "https://drive.google.com/file/d/1sfVRa1C-TtuGGuFEUgmbIjNqmGX5fe3G/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 23 Dec, Profit: Rs. 357\n"
-    },
-    {
-      "id": "1NqJoY1BZWoUhZa-h4AGILKwQe3b4BTNf",
-      "name": "358-12-24.txt",
-      "url": "https://drive.google.com/file/d/1NqJoY1BZWoUhZa-h4AGILKwQe3b4BTNf/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 24 Dec, Profit: Rs. 358\n"
-    },
-    {
-      "id": "19-43vhnVpaqWxnZxfivYd1qYxvT-f2vS",
-      "name": "359-12-25.txt",
-      "url": "https://drive.google.com/file/d/19-43vhnVpaqWxnZxfivYd1qYxvT-f2vS/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 25 Dec, Profit: Rs. 359\n"
-    },
-    {
-      "id": "11ECu9wDnuNF1KgTRdoW0lFYMwbv_jIoB",
-      "name": "360-12-26.txt",
-      "url": "https://drive.google.com/file/d/11ECu9wDnuNF1KgTRdoW0lFYMwbv_jIoB/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 26 Dec, Profit: Rs. 360\n"
-    },
-    {
-      "id": "1l665w2w8_KJBLhCxsqE3rLDHt3OJPIlI",
-      "name": "361-12-27.txt",
-      "url": "https://drive.google.com/file/d/1l665w2w8_KJBLhCxsqE3rLDHt3OJPIlI/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 27 Dec, Profit: Rs. 361\n"
-    },
-    {
-      "id": "1DXqyRcj8jrUiasIPMYXwfwNq9DUucKKN",
-      "name": "362-12-28.txt",
-      "url": "https://drive.google.com/file/d/1DXqyRcj8jrUiasIPMYXwfwNq9DUucKKN/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 28 Dec, Profit: Rs. 362\n"
-    },
-    {
-      "id": "170IJm2J9BdsLlIbXRQuWHLIsSadCQeWX",
-      "name": "363-12-29.txt",
-      "url": "https://drive.google.com/file/d/170IJm2J9BdsLlIbXRQuWHLIsSadCQeWX/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 29 Dec, Profit: Rs. 363\n"
-    },
-    {
-      "id": "16ym3Dl49zkrJLM1_9PArkRxY0QzX8Yka",
-      "name": "364-12-30.txt",
-      "url": "https://drive.google.com/file/d/16ym3Dl49zkrJLM1_9PArkRxY0QzX8Yka/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 30 Dec, Profit: Rs. 364\n"
-    },
-    {
-      "id": "15vejIBTwV_bunpZYelyxXfUAk_lPXlyD",
-      "name": "365-12-31.txt",
-      "url": "https://drive.google.com/file/d/15vejIBTwV_bunpZYelyxXfUAk_lPXlyD/view?usp=drivesdk",
-      "mime_type": "text/plain",
-      "content": "Date: 31 Dec, Profit: Rs. 365\n"
+      "id": "sample-353",
+      "name": "353-12-19.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-19",
+      "profit_paise": 35300
+    },
+    {
+      "id": "sample-354",
+      "name": "354-12-20.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-20",
+      "profit_paise": 35400
+    },
+    {
+      "id": "sample-355",
+      "name": "355-12-21.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-21",
+      "profit_paise": 35500
+    },
+    {
+      "id": "sample-356",
+      "name": "356-12-22.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-22",
+      "profit_paise": 35600
+    },
+    {
+      "id": "sample-357",
+      "name": "357-12-23.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-23",
+      "profit_paise": 35700
+    },
+    {
+      "id": "sample-358",
+      "name": "358-12-24.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-24",
+      "profit_paise": 35800
+    },
+    {
+      "id": "sample-359",
+      "name": "359-12-25.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-25",
+      "profit_paise": 35900
+    },
+    {
+      "id": "sample-360",
+      "name": "360-12-26.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-26",
+      "profit_paise": 36000
+    },
+    {
+      "id": "sample-361",
+      "name": "361-12-27.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-27",
+      "profit_paise": 36100
+    },
+    {
+      "id": "sample-362",
+      "name": "362-12-28.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-28",
+      "profit_paise": 36200
+    },
+    {
+      "id": "sample-363",
+      "name": "363-12-29.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-29",
+      "profit_paise": 36300
+    },
+    {
+      "id": "sample-364",
+      "name": "364-12-30.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-30",
+      "profit_paise": 36400
+    },
+    {
+      "id": "sample-365",
+      "name": "365-12-31.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": null,
+      "date": "2025-12-31",
+      "profit_paise": 36500
     }
   ]
 }

@@ -10,26 +10,37 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from query import FIRST, MONTHS
+from uploads import read_upload
 
 ROOT = Path(__file__).resolve().parent
-FOLDER_ID = "1nFQXMVCVYufzgIhNJFDQaZNLk3coGxqg"
-FOLDER_URL = f"https://drive.google.com/drive/folders/{FOLDER_ID}"
+FOLDER_ID = os.getenv("GOOGLE_DRIVE_FOLDER_ID")
+XLSX_MIME = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+FOLDER_URL = f"https://drive.google.com/drive/folders/{FOLDER_ID}" if FOLDER_ID else None
 
 
 def load_index(path=ROOT / "drive_snapshot.json"):
     snapshot = json.loads(path.read_text(encoding="utf-8"))
-    if snapshot["folder_id"] != FOLDER_ID:
+    if snapshot["folder_id"] not in {None, FOLDER_ID}:
         raise ValueError("The snapshot comes from a different Drive folder.")
     rows = []
     ids = set()
     for file in snapshot["files"]:
-        match = re.fullmatch(r"Date: (\d{1,2}) ([A-Za-z]+), Profit: Rs\. (\d+)", file["content"].strip())
-        if not match or file["mime_type"] != "text/plain" or file["id"] in ids:
+        if file["id"] in ids:
             raise ValueError(f"Invalid or duplicate Drive document {file['name']}")
-        day, month, profit = match.groups()
-        d = date(FIRST.year, MONTHS[month.lower()], int(day))
+        if file["mime_type"] == XLSX_MIME:
+            d = date.fromisoformat(file["date"])
+            cents = file["profit_paise"]
+            if type(cents) is not int:
+                raise ValueError(f"Invalid profit in {file['name']}")
+        else:
+            match = re.fullmatch(r"Date: (\d{1,2}) ([A-Za-z]+), Profit: Rs\. (\d+)", file.get("content", "").strip())
+            if file["mime_type"] != "text/plain" or not match:
+                raise ValueError(f"Invalid Drive document {file['name']}")
+            day, month, profit = match.groups()
+            d = date(FIRST.year, MONTHS[month.lower()], int(day))
+            cents = int(profit) * 100
         ids.add(file["id"])
-        rows.append((d.isoformat(), int(profit), file["name"], file["url"]))
+        rows.append((d.isoformat(), cents, file["name"], file["url"]))
     if not rows or len({row[0] for row in rows}) != len(rows):
         raise ValueError("The Drive sample must contain records with unique dates.")
     return rows, snapshot["indexed_at"]
@@ -49,7 +60,7 @@ class DriveIndex:
             rows, indexed_at = load_index(self.path)
             db = sqlite3.connect(":memory:", check_same_thread=False)
             try:
-                db.execute("CREATE TABLE daily (date TEXT PRIMARY KEY, profit INTEGER, name TEXT, url TEXT)")
+                db.execute("CREATE TABLE daily (date TEXT PRIMARY KEY, profit_paise INTEGER, name TEXT, url TEXT)")
                 db.executemany("INSERT INTO daily VALUES (?, ?, ?, ?)", rows)
                 db.commit()
             except sqlite3.Error:
@@ -79,6 +90,8 @@ class DriveIndex:
 
 
 def refresh(token):
+    if not FOLDER_ID or not re.fullmatch(r"[A-Za-z0-9_-]{10,150}", FOLDER_ID):
+        raise ValueError("Set GOOGLE_DRIVE_FOLDER_ID to the ID of your Drive folder.")
     def get(path, **params):
         req = Request(f"https://www.googleapis.com/drive/v3/{path}?{urlencode(params)}",
                       headers={"Authorization": f"Bearer {token}"})
@@ -88,7 +101,7 @@ def refresh(token):
     files = []
     next_page = ""
     while True:
-        page = json.loads(get("files", q=f"'{FOLDER_ID}' in parents and trashed = false and mimeType = 'text/plain'",
+        page = json.loads(get("files", q=f"'{FOLDER_ID}' in parents and trashed = false and mimeType = '{XLSX_MIME}'",
                               fields="nextPageToken,files(id,name,mimeType,webViewLink)", pageSize=1000,
                               **({"pageToken": next_page} if next_page else {})))
         files.extend(page["files"])
@@ -98,9 +111,13 @@ def refresh(token):
 
     def download(file):
         file_id = file["id"]
+        ledger = read_upload(file["name"], get(f"files/{file_id}", alt="media"))
+        if len(ledger.rows) != 1:
+            raise ValueError(f"Expected one profit row in {file['name']}")
+        day, cents, _ = ledger.rows[0]
         return {"id": file_id, "name": file["name"], "mime_type": file["mimeType"],
                 "url": file.get("webViewLink") or f"https://drive.google.com/open?id={file_id}",
-                "content": get(f"files/{file_id}", alt="media").decode("utf-8")}
+                "date": day.isoformat(), "profit_paise": cents}
 
     from datetime import datetime, timezone
     import tempfile
@@ -122,4 +139,4 @@ if __name__ == "__main__":
     if not token:
         raise SystemExit("Set GOOGLE_DRIVE_ACCESS_TOKEN to an OAuth access token with Drive read access.")
     refresh(token)
-    print(f"Indexed {len(load_index()[0])} text files from Google Drive.")
+    print(f"Indexed {len(load_index()[0])} Excel files from Google Drive.")
